@@ -1,0 +1,31 @@
+company_id,company_name,company_type,country,accounts_receivable_total,accounts_receivable_count,accounts_receivable_overdue,accounts_payable_total,accounts_payable_count,accounts_payable_overdue,net_position,net_position_type
+C001,Apex Auto Components,tier1,USA,4567000,18,580000,1392000,14,0,3175000,net_creditor
+C002,TechDrive Systems,tier1,Germany,4453000,19,774000,1517000,14,107000,2936000,net_creditor
+C003,PowerTrain Industries,tier1,Japan,4607000,20,670000,1666000,20,173000,2941000,net_creditor
+C004,Summit Manufacturing,tier1,USA,4447000,17,758000,1712000,15,376000,2735000,net_creditor
+C005,Precision Parts Inc,tier2,Mexico,1796000,18,280000,271000,6,69000,1525000,net_creditor
+C006,AutoMetal Solutions,tier2,USA,303000,3,0,299000,6,50000,4000,net_creditor
+C007,ElectroTech Components,tier2,South Korea,390000,5,53000,237000,5,48000,153000,net_creditor
+C008,DriveShaft Specialists,tier2,USA,617000,5,113000,198000,5,39000,419000,net_creditor
+C009,Rubber & Plastics Co,tier2,Mexico,571000,7,0,264000,5,0,307000,net_creditor
+C010,Bearing Works Ltd,tier2,Germany,694000,8,188000,345000,10,0,349000,net_creditor
+C011,Brake Systems Pro,tier2,USA,1756000,17,75000,395000,7,0,1361000,net_creditor
+C012,Filter Tech International,tier2,Japan,823000,9,99000,416000,10,30000,407000,net_creditor
+C013,Steel Supply Corp,tier3,USA,384000,9,69000,0,0,0,384000,net_creditor
+C014,Aluminum Works,tier3,Mexico,346000,6,0,0,0,0,346000,net_creditor
+C015,Polymer Products,tier3,USA,274000,5,0,0,0,0,274000,net_creditor
+C016,Electronics Parts Co,tier3,South Korea,354000,7,50000,0,0,0,354000,net_creditor
+C017,Fastener Specialists,tier3,USA,463000,12,39000,0,0,0,463000,net_creditor
+C018,Rubber Raw Materials,tier3,Mexico,221000,5,0,0,0,0,221000,net_creditor
+C019,Precision Machining,tier3,Germany,145000,4,0,0,0,0,145000,net_creditor
+C020,Circuit Board Mfg,tier3,South Korea,238000,6,78000,0,0,0,238000,net_creditor
+C021,AutoZone Supply Chain,distributor,USA,545000,30,25000,5801000,27,1405000,-5256000,net_debtor
+C022,Parts Distribution Network,distributor,USA,554000,32,92000,4440000,21,137000,-3886000,net_debtor
+C023,Regional Auto Parts,distributor,Mexico,461000,24,28000,4215000,20,544000,-3754000,net_debtor
+C024,Import Parts Depot,distributor,USA,98000,6,0,4524000,21,848000,-4426000,net_debtor
+C025,Metro Auto Repair,repair,USA,0,0,0,286000,17,77000,-286000,net_debtor
+C026,Quick Fix Automotive,repair,USA,0,0,0,329000,20,0,-329000,net_debtor
+C027,Professional Auto Service,repair,Mexico,0,0,0,166000,12,25000,-166000,net_debtor
+C028,Express Car Care,repair,USA,0,0,0,247000,13,0,-247000,net_debtor
+C029,Elite Auto Works,repair,USA,0,0,0,219000,14,43000,-219000,net_debtor
+C030,Family Auto Repair,repair,Mexico,0,0,0,168000,10,0,-168000,net_debtor

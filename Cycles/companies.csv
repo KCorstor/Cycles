@@ -1,0 +1,31 @@
+id,name,type,country
+C001,Apex Auto Components,tier1,USA
+C002,TechDrive Systems,tier1,Germany
+C003,PowerTrain Industries,tier1,Japan
+C004,Summit Manufacturing,tier1,USA
+C005,Precision Parts Inc,tier2,Mexico
+C006,AutoMetal Solutions,tier2,USA
+C007,ElectroTech Components,tier2,South Korea
+C008,DriveShaft Specialists,tier2,USA
+C009,Rubber & Plastics Co,tier2,Mexico
+C010,Bearing Works Ltd,tier2,Germany
+C011,Brake Systems Pro,tier2,USA
+C012,Filter Tech International,tier2,Japan
+C013,Steel Supply Corp,tier3,USA
+C014,Aluminum Works,tier3,Mexico
+C015,Polymer Products,tier3,USA
+C016,Electronics Parts Co,tier3,South Korea
+C017,Fastener Specialists,tier3,USA
+C018,Rubber Raw Materials,tier3,Mexico
+C019,Precision Machining,tier3,Germany
+C020,Circuit Board Mfg,tier3,South Korea
+C021,AutoZone Supply Chain,distributor,USA
+C022,Parts Distribution Network,distributor,USA
+C023,Regional Auto Parts,distributor,Mexico
+C024,Import Parts Depot,distributor,USA
+C025,Metro Auto Repair,repair,USA
+C026,Quick Fix Automotive,repair,USA
+C027,Professional Auto Service,repair,Mexico
+C028,Express Car Care,repair,USA
+C029,Elite Auto Works,repair,USA
+C030,Family Auto Repair,repair,Mexico

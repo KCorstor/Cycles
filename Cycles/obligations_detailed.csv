@@ -1,0 +1,293 @@
+invoice_id,creditor_id,creditor_name,creditor_country,debtor_id,debtor_name,debtor_country,amount_usd,currency,invoice_date,due_date,days_until_due,status,relationship_type
+INV-1000,C014,Aluminum Works,Mexico,C005,Precision Parts Inc,Mexico,43000,USD,2025-09-19,2025-11-18,7,pending,tier3_to_tier2
+INV-1001,C013,Steel Supply Corp,USA,C005,Precision Parts Inc,Mexico,28000,USD,2025-11-10,2026-01-09,59,pending,tier3_to_tier2
+INV-1002,C013,Steel Supply Corp,USA,C005,Precision Parts Inc,Mexico,26000,USD,2025-11-16,2026-01-15,65,pending,tier3_to_tier2
+INV-1003,C013,Steel Supply Corp,USA,C005,Precision Parts Inc,Mexico,69000,USD,2025-09-06,2025-11-05,-6,overdue,tier3_to_tier2
+INV-1004,C018,Rubber Raw Materials,Mexico,C005,Precision Parts Inc,Mexico,26000,USD,2025-09-29,2025-11-28,17,pending,tier3_to_tier2
+INV-1005,C015,Polymer Products,USA,C005,Precision Parts Inc,Mexico,79000,USD,2025-11-18,2026-01-17,67,pending,tier3_to_tier2
+INV-1006,C016,Electronics Parts Co,South Korea,C006,AutoMetal Solutions,USA,68000,USD,2025-09-30,2025-11-29,18,pending,tier3_to_tier2
+INV-1007,C016,Electronics Parts Co,South Korea,C006,AutoMetal Solutions,USA,72000,USD,2025-11-16,2026-01-15,65,pending,tier3_to_tier2
+INV-1008,C016,Electronics Parts Co,South Korea,C006,AutoMetal Solutions,USA,50000,USD,2025-09-02,2025-11-01,-10,overdue,tier3_to_tier2
+INV-1009,C018,Rubber Raw Materials,Mexico,C006,AutoMetal Solutions,USA,69000,USD,2025-10-15,2025-12-14,33,pending,tier3_to_tier2
+INV-1010,C015,Polymer Products,USA,C007,ElectroTech Components,South Korea,26000,USD,2025-10-20,2025-12-19,38,pending,tier3_to_tier2
+INV-1011,C014,Aluminum Works,Mexico,C007,ElectroTech Components,South Korea,60000,USD,2025-10-16,2025-12-15,34,pending,tier3_to_tier2
+INV-1012,C020,Circuit Board Mfg,South Korea,C007,ElectroTech Components,South Korea,48000,USD,2025-09-07,2025-11-06,-5,overdue,tier3_to_tier2
+INV-1013,C020,Circuit Board Mfg,South Korea,C007,ElectroTech Components,South Korea,73000,USD,2025-11-09,2026-01-08,58,pending,tier3_to_tier2
+INV-1014,C020,Circuit Board Mfg,South Korea,C007,ElectroTech Components,South Korea,30000,USD,2025-10-20,2025-12-19,38,pending,tier3_to_tier2
+INV-1015,C017,Fastener Specialists,USA,C008,DriveShaft Specialists,USA,61000,USD,2025-11-14,2026-01-13,63,pending,tier3_to_tier2
+INV-1016,C017,Fastener Specialists,USA,C008,DriveShaft Specialists,USA,39000,USD,2025-09-10,2025-11-09,-2,overdue,tier3_to_tier2
+INV-1017,C017,Fastener Specialists,USA,C008,DriveShaft Specialists,USA,20000,USD,2025-11-25,2026-01-24,74,pending,tier3_to_tier2
+INV-1018,C019,Precision Machining,Germany,C008,DriveShaft Specialists,USA,52000,USD,2025-09-12,2025-11-11,0,pending,tier3_to_tier2
+INV-1019,C014,Aluminum Works,Mexico,C009,Rubber & Plastics Co,Mexico,73000,USD,2025-11-22,2026-01-21,71,pending,tier3_to_tier2
+INV-1020,C014,Aluminum Works,Mexico,C009,Rubber & Plastics Co,Mexico,61000,USD,2025-09-22,2025-11-21,10,pending,tier3_to_tier2
+INV-1021,C016,Electronics Parts Co,South Korea,C009,Rubber & Plastics Co,Mexico,60000,USD,2025-09-28,2025-11-27,16,pending,tier3_to_tier2
+INV-1022,C016,Electronics Parts Co,South Korea,C009,Rubber & Plastics Co,Mexico,49000,USD,2025-11-23,2026-01-22,72,pending,tier3_to_tier2
+INV-1023,C015,Polymer Products,USA,C010,Bearing Works Ltd,Germany,46000,USD,2025-09-22,2025-11-21,10,pending,tier3_to_tier2
+INV-1024,C015,Polymer Products,USA,C010,Bearing Works Ltd,Germany,74000,USD,2025-10-20,2025-12-19,38,pending,tier3_to_tier2
+INV-1025,C015,Polymer Products,USA,C010,Bearing Works Ltd,Germany,49000,USD,2025-11-22,2026-01-21,71,pending,tier3_to_tier2
+INV-1026,C017,Fastener Specialists,USA,C010,Bearing Works Ltd,Germany,43000,USD,2025-10-13,2025-12-12,31,pending,tier3_to_tier2
+INV-1027,C017,Fastener Specialists,USA,C010,Bearing Works Ltd,Germany,22000,USD,2025-10-01,2025-11-30,19,pending,tier3_to_tier2
+INV-1028,C017,Fastener Specialists,USA,C010,Bearing Works Ltd,Germany,19000,USD,2025-10-12,2025-12-11,30,pending,tier3_to_tier2
+INV-1029,C017,Fastener Specialists,USA,C011,Brake Systems Pro,USA,55000,USD,2025-09-29,2025-11-28,17,pending,tier3_to_tier2
+INV-1030,C017,Fastener Specialists,USA,C011,Brake Systems Pro,USA,78000,USD,2025-10-22,2025-12-21,40,pending,tier3_to_tier2
+INV-1031,C017,Fastener Specialists,USA,C011,Brake Systems Pro,USA,73000,USD,2025-09-20,2025-11-19,8,pending,tier3_to_tier2
+INV-1032,C013,Steel Supply Corp,USA,C011,Brake Systems Pro,USA,32000,USD,2025-10-03,2025-12-02,21,pending,tier3_to_tier2
+INV-1033,C013,Steel Supply Corp,USA,C011,Brake Systems Pro,USA,48000,USD,2025-11-15,2026-01-14,64,pending,tier3_to_tier2
+INV-1034,C014,Aluminum Works,Mexico,C011,Brake Systems Pro,USA,66000,USD,2025-10-18,2025-12-17,36,pending,tier3_to_tier2
+INV-1035,C014,Aluminum Works,Mexico,C011,Brake Systems Pro,USA,43000,USD,2025-09-19,2025-11-18,7,pending,tier3_to_tier2
+INV-1036,C020,Circuit Board Mfg,South Korea,C012,Filter Tech International,Japan,35000,USD,2025-10-26,2025-12-25,44,pending,tier3_to_tier2
+INV-1037,C013,Steel Supply Corp,USA,C012,Filter Tech International,Japan,23000,USD,2025-10-21,2025-12-20,39,pending,tier3_to_tier2
+INV-1038,C013,Steel Supply Corp,USA,C012,Filter Tech International,Japan,63000,USD,2025-11-17,2026-01-16,66,pending,tier3_to_tier2
+INV-1039,C013,Steel Supply Corp,USA,C012,Filter Tech International,Japan,74000,USD,2025-11-08,2026-01-07,57,pending,tier3_to_tier2
+INV-1040,C019,Precision Machining,Germany,C012,Filter Tech International,Japan,16000,USD,2025-09-16,2025-11-15,4,pending,tier3_to_tier2
+INV-1041,C019,Precision Machining,Germany,C012,Filter Tech International,Japan,49000,USD,2025-11-23,2026-01-22,72,pending,tier3_to_tier2
+INV-1042,C018,Rubber Raw Materials,Mexico,C012,Filter Tech International,Japan,29000,USD,2025-10-09,2025-12-08,27,pending,tier3_to_tier2
+INV-1043,C018,Rubber Raw Materials,Mexico,C012,Filter Tech International,Japan,70000,USD,2025-09-22,2025-11-21,10,pending,tier3_to_tier2
+INV-1044,C005,Precision Parts Inc,Mexico,C001,Apex Auto Components,USA,95000,USD,2025-11-05,2026-01-04,54,pending,tier2_to_tier1
+INV-1045,C005,Precision Parts Inc,Mexico,C001,Apex Auto Components,USA,77000,USD,2025-11-21,2026-01-20,70,pending,tier2_to_tier1
+INV-1046,C005,Precision Parts Inc,Mexico,C001,Apex Auto Components,USA,126000,USD,2025-11-22,2026-01-21,71,pending,tier2_to_tier1
+INV-1047,C005,Precision Parts Inc,Mexico,C001,Apex Auto Components,USA,179000,USD,2025-11-18,2026-01-17,67,pending,tier2_to_tier1
+INV-1048,C010,Bearing Works Ltd,Germany,C001,Apex Auto Components,USA,89000,USD,2025-10-19,2025-12-18,37,pending,tier2_to_tier1
+INV-1049,C010,Bearing Works Ltd,Germany,C001,Apex Auto Components,USA,91000,USD,2025-11-10,2026-01-09,59,pending,tier2_to_tier1
+INV-1050,C011,Brake Systems Pro,USA,C001,Apex Auto Components,USA,50000,USD,2025-11-17,2026-01-16,66,pending,tier2_to_tier1
+INV-1051,C011,Brake Systems Pro,USA,C001,Apex Auto Components,USA,132000,USD,2025-11-03,2026-01-02,52,pending,tier2_to_tier1
+INV-1052,C011,Brake Systems Pro,USA,C001,Apex Auto Components,USA,54000,USD,2025-09-16,2025-11-15,4,pending,tier2_to_tier1
+INV-1053,C011,Brake Systems Pro,USA,C001,Apex Auto Components,USA,142000,USD,2025-10-11,2025-12-10,29,pending,tier2_to_tier1
+INV-1054,C007,ElectroTech Components,South Korea,C001,Apex Auto Components,USA,64000,USD,2025-10-02,2025-12-01,20,pending,tier2_to_tier1
+INV-1055,C007,ElectroTech Components,South Korea,C001,Apex Auto Components,USA,195000,USD,2025-09-12,2025-11-11,0,pending,tier2_to_tier1
+INV-1056,C012,Filter Tech International,Japan,C002,TechDrive Systems,Germany,82000,USD,2025-09-18,2025-11-17,6,pending,tier2_to_tier1
+INV-1057,C012,Filter Tech International,Japan,C002,TechDrive Systems,Germany,171000,USD,2025-11-11,2026-01-10,60,pending,tier2_to_tier1
+INV-1058,C012,Filter Tech International,Japan,C002,TechDrive Systems,Germany,92000,USD,2025-10-05,2025-12-04,23,pending,tier2_to_tier1
+INV-1059,C012,Filter Tech International,Japan,C002,TechDrive Systems,Germany,185000,USD,2025-11-18,2026-01-17,67,pending,tier2_to_tier1
+INV-1060,C011,Brake Systems Pro,USA,C002,TechDrive Systems,Germany,104000,USD,2025-11-10,2026-01-09,59,pending,tier2_to_tier1
+INV-1061,C011,Brake Systems Pro,USA,C002,TechDrive Systems,Germany,101000,USD,2025-10-11,2025-12-10,29,pending,tier2_to_tier1
+INV-1062,C011,Brake Systems Pro,USA,C002,TechDrive Systems,Germany,152000,USD,2025-11-26,2026-01-25,75,pending,tier2_to_tier1
+INV-1063,C005,Precision Parts Inc,Mexico,C002,TechDrive Systems,Germany,145000,USD,2025-10-28,2025-12-27,46,pending,tier2_to_tier1
+INV-1064,C005,Precision Parts Inc,Mexico,C002,TechDrive Systems,Germany,182000,USD,2025-10-29,2025-12-28,47,pending,tier2_to_tier1
+INV-1065,C005,Precision Parts Inc,Mexico,C002,TechDrive Systems,Germany,80000,USD,2025-10-03,2025-12-02,21,pending,tier2_to_tier1
+INV-1066,C005,Precision Parts Inc,Mexico,C002,TechDrive Systems,Germany,107000,USD,2025-09-10,2025-11-09,-2,overdue,tier2_to_tier1
+INV-1067,C005,Precision Parts Inc,Mexico,C003,PowerTrain Industries,Japan,106000,USD,2025-09-02,2025-11-01,-10,overdue,tier2_to_tier1
+INV-1068,C005,Precision Parts Inc,Mexico,C003,PowerTrain Industries,Japan,68000,USD,2025-11-21,2026-01-20,70,pending,tier2_to_tier1
+INV-1069,C005,Precision Parts Inc,Mexico,C003,PowerTrain Industries,Japan,65000,USD,2025-10-01,2025-11-30,19,pending,tier2_to_tier1
+INV-1070,C005,Precision Parts Inc,Mexico,C003,PowerTrain Industries,Japan,67000,USD,2025-09-06,2025-11-05,-6,overdue,tier2_to_tier1
+INV-1071,C009,Rubber & Plastics Co,Mexico,C003,PowerTrain Industries,Japan,68000,USD,2025-11-06,2026-01-05,55,pending,tier2_to_tier1
+INV-1072,C009,Rubber & Plastics Co,Mexico,C003,PowerTrain Industries,Japan,110000,USD,2025-10-07,2025-12-06,25,pending,tier2_to_tier1
+INV-1073,C009,Rubber & Plastics Co,Mexico,C003,PowerTrain Industries,Japan,174000,USD,2025-09-29,2025-11-28,17,pending,tier2_to_tier1
+INV-1074,C011,Brake Systems Pro,USA,C003,PowerTrain Industries,Japan,83000,USD,2025-11-14,2026-01-13,63,pending,tier2_to_tier1
+INV-1075,C011,Brake Systems Pro,USA,C003,PowerTrain Industries,Japan,197000,USD,2025-11-01,2025-12-31,50,pending,tier2_to_tier1
+INV-1076,C011,Brake Systems Pro,USA,C003,PowerTrain Industries,Japan,112000,USD,2025-11-01,2025-12-31,50,pending,tier2_to_tier1
+INV-1077,C011,Brake Systems Pro,USA,C003,PowerTrain Industries,Japan,154000,USD,2025-09-26,2025-11-25,14,pending,tier2_to_tier1
+INV-1078,C006,AutoMetal Solutions,USA,C003,PowerTrain Industries,Japan,74000,USD,2025-11-25,2026-01-24,74,pending,tier2_to_tier1
+INV-1079,C006,AutoMetal Solutions,USA,C003,PowerTrain Industries,Japan,160000,USD,2025-10-17,2025-12-16,35,pending,tier2_to_tier1
+INV-1080,C011,Brake Systems Pro,USA,C004,Summit Manufacturing,USA,75000,USD,2025-09-09,2025-11-08,-3,overdue,tier2_to_tier1
+INV-1081,C011,Brake Systems Pro,USA,C004,Summit Manufacturing,USA,153000,USD,2025-10-15,2025-12-14,33,pending,tier2_to_tier1
+INV-1082,C011,Brake Systems Pro,USA,C004,Summit Manufacturing,USA,77000,USD,2025-10-03,2025-12-02,21,pending,tier2_to_tier1
+INV-1083,C011,Brake Systems Pro,USA,C004,Summit Manufacturing,USA,99000,USD,2025-09-26,2025-11-25,14,pending,tier2_to_tier1
+INV-1084,C008,DriveShaft Specialists,USA,C004,Summit Manufacturing,USA,164000,USD,2025-09-19,2025-11-18,7,pending,tier2_to_tier1
+INV-1085,C008,DriveShaft Specialists,USA,C004,Summit Manufacturing,USA,158000,USD,2025-09-25,2025-11-24,13,pending,tier2_to_tier1
+INV-1086,C008,DriveShaft Specialists,USA,C004,Summit Manufacturing,USA,121000,USD,2025-10-31,2025-12-30,49,pending,tier2_to_tier1
+INV-1087,C008,DriveShaft Specialists,USA,C004,Summit Manufacturing,USA,113000,USD,2025-09-11,2025-11-10,-1,overdue,tier2_to_tier1
+INV-1088,C010,Bearing Works Ltd,Germany,C004,Summit Manufacturing,USA,190000,USD,2025-09-14,2025-11-13,2,pending,tier2_to_tier1
+INV-1089,C010,Bearing Works Ltd,Germany,C004,Summit Manufacturing,USA,62000,USD,2025-11-24,2026-01-23,73,pending,tier2_to_tier1
+INV-1090,C010,Bearing Works Ltd,Germany,C004,Summit Manufacturing,USA,188000,USD,2025-09-03,2025-11-02,-9,overdue,tier2_to_tier1
+INV-1091,C005,Precision Parts Inc,Mexico,C004,Summit Manufacturing,USA,110000,USD,2025-09-23,2025-11-22,11,pending,tier2_to_tier1
+INV-1092,C005,Precision Parts Inc,Mexico,C004,Summit Manufacturing,USA,154000,USD,2025-11-03,2026-01-02,52,pending,tier2_to_tier1
+INV-1093,C001,Apex Auto Components,USA,C021,AutoZone Supply Chain,USA,209000,USD,2025-10-23,2025-12-22,41,pending,tier1_to_distributor
+INV-1094,C001,Apex Auto Components,USA,C021,AutoZone Supply Chain,USA,130000,USD,2025-09-23,2025-11-22,11,pending,tier1_to_distributor
+INV-1095,C001,Apex Auto Components,USA,C021,AutoZone Supply Chain,USA,294000,USD,2025-09-02,2025-11-01,-10,overdue,tier1_to_distributor
+INV-1096,C001,Apex Auto Components,USA,C021,AutoZone Supply Chain,USA,299000,USD,2025-10-05,2025-12-04,23,pending,tier1_to_distributor
+INV-1097,C001,Apex Auto Components,USA,C021,AutoZone Supply Chain,USA,332000,USD,2025-10-08,2025-12-07,26,pending,tier1_to_distributor
+INV-1098,C001,Apex Auto Components,USA,C021,AutoZone Supply Chain,USA,316000,USD,2025-11-12,2026-01-11,61,pending,tier1_to_distributor
+INV-1099,C002,TechDrive Systems,Germany,C021,AutoZone Supply Chain,USA,179000,USD,2025-09-26,2025-11-25,14,pending,tier1_to_distributor
+INV-1100,C002,TechDrive Systems,Germany,C021,AutoZone Supply Chain,USA,251000,USD,2025-09-29,2025-11-28,17,pending,tier1_to_distributor
+INV-1101,C002,TechDrive Systems,Germany,C021,AutoZone Supply Chain,USA,129000,USD,2025-11-15,2026-01-14,64,pending,tier1_to_distributor
+INV-1102,C002,TechDrive Systems,Germany,C021,AutoZone Supply Chain,USA,377000,USD,2025-09-09,2025-11-08,-3,overdue,tier1_to_distributor
+INV-1103,C002,TechDrive Systems,Germany,C021,AutoZone Supply Chain,USA,260000,USD,2025-09-09,2025-11-08,-3,overdue,tier1_to_distributor
+INV-1104,C002,TechDrive Systems,Germany,C021,AutoZone Supply Chain,USA,125000,USD,2025-11-15,2026-01-14,64,pending,tier1_to_distributor
+INV-1105,C003,PowerTrain Industries,Japan,C021,AutoZone Supply Chain,USA,357000,USD,2025-11-08,2026-01-07,57,pending,tier1_to_distributor
+INV-1106,C003,PowerTrain Industries,Japan,C021,AutoZone Supply Chain,USA,180000,USD,2025-09-09,2025-11-08,-3,overdue,tier1_to_distributor
+INV-1107,C003,PowerTrain Industries,Japan,C021,AutoZone Supply Chain,USA,360000,USD,2025-09-12,2025-11-11,0,pending,tier1_to_distributor
+INV-1108,C003,PowerTrain Industries,Japan,C021,AutoZone Supply Chain,USA,195000,USD,2025-09-10,2025-11-09,-2,overdue,tier1_to_distributor
+INV-1109,C003,PowerTrain Industries,Japan,C021,AutoZone Supply Chain,USA,134000,USD,2025-10-02,2025-12-01,20,pending,tier1_to_distributor
+INV-1110,C003,PowerTrain Industries,Japan,C021,AutoZone Supply Chain,USA,306000,USD,2025-09-17,2025-11-16,5,pending,tier1_to_distributor
+INV-1111,C004,Summit Manufacturing,USA,C021,AutoZone Supply Chain,USA,396000,USD,2025-11-17,2026-01-16,66,pending,tier1_to_distributor
+INV-1112,C004,Summit Manufacturing,USA,C021,AutoZone Supply Chain,USA,120000,USD,2025-11-20,2026-01-19,69,pending,tier1_to_distributor
+INV-1113,C004,Summit Manufacturing,USA,C021,AutoZone Supply Chain,USA,141000,USD,2025-10-25,2025-12-24,43,pending,tier1_to_distributor
+INV-1114,C004,Summit Manufacturing,USA,C021,AutoZone Supply Chain,USA,398000,USD,2025-11-13,2026-01-12,62,pending,tier1_to_distributor
+INV-1115,C001,Apex Auto Components,USA,C022,Parts Distribution Network,USA,233000,USD,2025-09-28,2025-11-27,16,pending,tier1_to_distributor
+INV-1116,C001,Apex Auto Components,USA,C022,Parts Distribution Network,USA,260000,USD,2025-10-02,2025-12-01,20,pending,tier1_to_distributor
+INV-1117,C001,Apex Auto Components,USA,C022,Parts Distribution Network,USA,235000,USD,2025-10-22,2025-12-21,40,pending,tier1_to_distributor
+INV-1118,C001,Apex Auto Components,USA,C022,Parts Distribution Network,USA,167000,USD,2025-11-26,2026-01-25,75,pending,tier1_to_distributor
+INV-1119,C001,Apex Auto Components,USA,C022,Parts Distribution Network,USA,253000,USD,2025-10-30,2025-12-29,48,pending,tier1_to_distributor
+INV-1120,C002,TechDrive Systems,Germany,C022,Parts Distribution Network,USA,137000,USD,2025-09-03,2025-11-02,-9,overdue,tier1_to_distributor
+INV-1121,C002,TechDrive Systems,Germany,C022,Parts Distribution Network,USA,334000,USD,2025-11-20,2026-01-19,69,pending,tier1_to_distributor
+INV-1122,C002,TechDrive Systems,Germany,C022,Parts Distribution Network,USA,388000,USD,2025-09-14,2025-11-13,2,pending,tier1_to_distributor
+INV-1123,C002,TechDrive Systems,Germany,C022,Parts Distribution Network,USA,137000,USD,2025-11-09,2026-01-08,58,pending,tier1_to_distributor
+INV-1124,C002,TechDrive Systems,Germany,C022,Parts Distribution Network,USA,209000,USD,2025-11-05,2026-01-04,54,pending,tier1_to_distributor
+INV-1125,C003,PowerTrain Industries,Japan,C022,Parts Distribution Network,USA,167000,USD,2025-10-16,2025-12-15,34,pending,tier1_to_distributor
+INV-1126,C003,PowerTrain Industries,Japan,C022,Parts Distribution Network,USA,135000,USD,2025-10-03,2025-12-02,21,pending,tier1_to_distributor
+INV-1127,C003,PowerTrain Industries,Japan,C022,Parts Distribution Network,USA,289000,USD,2025-10-08,2025-12-07,26,pending,tier1_to_distributor
+INV-1128,C003,PowerTrain Industries,Japan,C022,Parts Distribution Network,USA,180000,USD,2025-10-28,2025-12-27,46,pending,tier1_to_distributor
+INV-1129,C003,PowerTrain Industries,Japan,C022,Parts Distribution Network,USA,378000,USD,2025-10-10,2025-12-09,28,pending,tier1_to_distributor
+INV-1130,C004,Summit Manufacturing,USA,C022,Parts Distribution Network,USA,383000,USD,2025-10-10,2025-12-09,28,pending,tier1_to_distributor
+INV-1131,C004,Summit Manufacturing,USA,C022,Parts Distribution Network,USA,153000,USD,2025-09-19,2025-11-18,7,pending,tier1_to_distributor
+INV-1132,C004,Summit Manufacturing,USA,C022,Parts Distribution Network,USA,235000,USD,2025-09-16,2025-11-15,4,pending,tier1_to_distributor
+INV-1133,C001,Apex Auto Components,USA,C023,Regional Auto Parts,Mexico,383000,USD,2025-09-21,2025-11-20,9,pending,tier1_to_distributor
+INV-1134,C001,Apex Auto Components,USA,C023,Regional Auto Parts,Mexico,239000,USD,2025-10-08,2025-12-07,26,pending,tier1_to_distributor
+INV-1135,C001,Apex Auto Components,USA,C023,Regional Auto Parts,Mexico,207000,USD,2025-10-15,2025-12-14,33,pending,tier1_to_distributor
+INV-1136,C002,TechDrive Systems,Germany,C023,Regional Auto Parts,Mexico,235000,USD,2025-11-05,2026-01-04,54,pending,tier1_to_distributor
+INV-1137,C002,TechDrive Systems,Germany,C023,Regional Auto Parts,Mexico,350000,USD,2025-10-04,2025-12-03,22,pending,tier1_to_distributor
+INV-1138,C002,TechDrive Systems,Germany,C023,Regional Auto Parts,Mexico,126000,USD,2025-09-13,2025-11-12,1,pending,tier1_to_distributor
+INV-1139,C002,TechDrive Systems,Germany,C023,Regional Auto Parts,Mexico,316000,USD,2025-10-07,2025-12-06,25,pending,tier1_to_distributor
+INV-1140,C003,PowerTrain Industries,Japan,C023,Regional Auto Parts,Mexico,101000,USD,2025-10-14,2025-12-13,32,pending,tier1_to_distributor
+INV-1141,C003,PowerTrain Industries,Japan,C023,Regional Auto Parts,Mexico,166000,USD,2025-11-22,2026-01-21,71,pending,tier1_to_distributor
+INV-1142,C003,PowerTrain Industries,Japan,C023,Regional Auto Parts,Mexico,234000,USD,2025-09-22,2025-11-21,10,pending,tier1_to_distributor
+INV-1143,C004,Summit Manufacturing,USA,C023,Regional Auto Parts,Mexico,382000,USD,2025-10-26,2025-12-25,44,pending,tier1_to_distributor
+INV-1144,C004,Summit Manufacturing,USA,C023,Regional Auto Parts,Mexico,387000,USD,2025-09-03,2025-11-02,-9,overdue,tier1_to_distributor
+INV-1145,C004,Summit Manufacturing,USA,C023,Regional Auto Parts,Mexico,157000,USD,2025-09-11,2025-11-10,-1,overdue,tier1_to_distributor
+INV-1146,C004,Summit Manufacturing,USA,C023,Regional Auto Parts,Mexico,176000,USD,2025-11-10,2026-01-09,59,pending,tier1_to_distributor
+INV-1147,C004,Summit Manufacturing,USA,C023,Regional Auto Parts,Mexico,118000,USD,2025-10-19,2025-12-18,37,pending,tier1_to_distributor
+INV-1148,C004,Summit Manufacturing,USA,C023,Regional Auto Parts,Mexico,398000,USD,2025-11-11,2026-01-10,60,pending,tier1_to_distributor
+INV-1149,C001,Apex Auto Components,USA,C024,Import Parts Depot,USA,320000,USD,2025-09-18,2025-11-17,6,pending,tier1_to_distributor
+INV-1150,C001,Apex Auto Components,USA,C024,Import Parts Depot,USA,121000,USD,2025-10-11,2025-12-10,29,pending,tier1_to_distributor
+INV-1151,C001,Apex Auto Components,USA,C024,Import Parts Depot,USA,286000,USD,2025-09-07,2025-11-06,-5,overdue,tier1_to_distributor
+INV-1152,C001,Apex Auto Components,USA,C024,Import Parts Depot,USA,283000,USD,2025-09-28,2025-11-27,16,pending,tier1_to_distributor
+INV-1153,C002,TechDrive Systems,Germany,C024,Import Parts Depot,USA,152000,USD,2025-10-17,2025-12-16,35,pending,tier1_to_distributor
+INV-1154,C002,TechDrive Systems,Germany,C024,Import Parts Depot,USA,386000,USD,2025-10-24,2025-12-23,42,pending,tier1_to_distributor
+INV-1155,C002,TechDrive Systems,Germany,C024,Import Parts Depot,USA,179000,USD,2025-10-02,2025-12-01,20,pending,tier1_to_distributor
+INV-1156,C002,TechDrive Systems,Germany,C024,Import Parts Depot,USA,183000,USD,2025-09-24,2025-11-23,12,pending,tier1_to_distributor
+INV-1157,C003,PowerTrain Industries,Japan,C024,Import Parts Depot,USA,112000,USD,2025-09-24,2025-11-23,12,pending,tier1_to_distributor
+INV-1158,C003,PowerTrain Industries,Japan,C024,Import Parts Depot,USA,270000,USD,2025-10-24,2025-12-23,42,pending,tier1_to_distributor
+INV-1159,C003,PowerTrain Industries,Japan,C024,Import Parts Depot,USA,227000,USD,2025-10-06,2025-12-05,24,pending,tier1_to_distributor
+INV-1160,C003,PowerTrain Industries,Japan,C024,Import Parts Depot,USA,181000,USD,2025-09-15,2025-11-14,3,pending,tier1_to_distributor
+INV-1161,C003,PowerTrain Industries,Japan,C024,Import Parts Depot,USA,295000,USD,2025-09-06,2025-11-05,-6,overdue,tier1_to_distributor
+INV-1162,C003,PowerTrain Industries,Japan,C024,Import Parts Depot,USA,340000,USD,2025-09-30,2025-11-29,18,pending,tier1_to_distributor
+INV-1163,C004,Summit Manufacturing,USA,C024,Import Parts Depot,USA,335000,USD,2025-10-16,2025-12-15,34,pending,tier1_to_distributor
+INV-1164,C004,Summit Manufacturing,USA,C024,Import Parts Depot,USA,256000,USD,2025-10-01,2025-11-30,19,pending,tier1_to_distributor
+INV-1165,C004,Summit Manufacturing,USA,C024,Import Parts Depot,USA,214000,USD,2025-09-05,2025-11-04,-7,overdue,tier1_to_distributor
+INV-1166,C004,Summit Manufacturing,USA,C024,Import Parts Depot,USA,198000,USD,2025-10-23,2025-12-22,41,pending,tier1_to_distributor
+INV-1167,C023,Regional Auto Parts,Mexico,C025,Metro Auto Repair,USA,25000,USD,2025-11-06,2026-01-05,55,pending,distributor_to_repair
+INV-1168,C023,Regional Auto Parts,Mexico,C025,Metro Auto Repair,USA,17000,USD,2025-11-09,2026-01-08,58,pending,distributor_to_repair
+INV-1169,C023,Regional Auto Parts,Mexico,C025,Metro Auto Repair,USA,15000,USD,2025-09-05,2025-11-04,-7,overdue,distributor_to_repair
+INV-1170,C023,Regional Auto Parts,Mexico,C025,Metro Auto Repair,USA,8000,USD,2025-10-05,2025-12-04,23,pending,distributor_to_repair
+INV-1171,C023,Regional Auto Parts,Mexico,C025,Metro Auto Repair,USA,10000,USD,2025-11-15,2026-01-14,64,pending,distributor_to_repair
+INV-1172,C023,Regional Auto Parts,Mexico,C025,Metro Auto Repair,USA,13000,USD,2025-09-06,2025-11-05,-6,overdue,distributor_to_repair
+INV-1173,C021,AutoZone Supply Chain,USA,C025,Metro Auto Repair,USA,24000,USD,2025-10-27,2025-12-26,45,pending,distributor_to_repair
+INV-1174,C021,AutoZone Supply Chain,USA,C025,Metro Auto Repair,USA,16000,USD,2025-10-12,2025-12-11,30,pending,distributor_to_repair
+INV-1175,C021,AutoZone Supply Chain,USA,C025,Metro Auto Repair,USA,18000,USD,2025-11-18,2026-01-17,67,pending,distributor_to_repair
+INV-1176,C021,AutoZone Supply Chain,USA,C025,Metro Auto Repair,USA,21000,USD,2025-09-16,2025-11-15,4,pending,distributor_to_repair
+INV-1177,C022,Parts Distribution Network,USA,C025,Metro Auto Repair,USA,23000,USD,2025-09-26,2025-11-25,14,pending,distributor_to_repair
+INV-1178,C022,Parts Distribution Network,USA,C025,Metro Auto Repair,USA,13000,USD,2025-09-07,2025-11-06,-5,overdue,distributor_to_repair
+INV-1179,C022,Parts Distribution Network,USA,C025,Metro Auto Repair,USA,18000,USD,2025-09-02,2025-11-01,-10,overdue,distributor_to_repair
+INV-1180,C022,Parts Distribution Network,USA,C025,Metro Auto Repair,USA,21000,USD,2025-11-09,2026-01-08,58,pending,distributor_to_repair
+INV-1181,C022,Parts Distribution Network,USA,C025,Metro Auto Repair,USA,11000,USD,2025-10-18,2025-12-17,36,pending,distributor_to_repair
+INV-1182,C022,Parts Distribution Network,USA,C025,Metro Auto Repair,USA,18000,USD,2025-09-10,2025-11-09,-2,overdue,distributor_to_repair
+INV-1183,C022,Parts Distribution Network,USA,C025,Metro Auto Repair,USA,15000,USD,2025-11-20,2026-01-19,69,pending,distributor_to_repair
+INV-1184,C021,AutoZone Supply Chain,USA,C026,Quick Fix Automotive,USA,14000,USD,2025-11-26,2026-01-25,75,pending,distributor_to_repair
+INV-1185,C021,AutoZone Supply Chain,USA,C026,Quick Fix Automotive,USA,18000,USD,2025-10-13,2025-12-12,31,pending,distributor_to_repair
+INV-1186,C021,AutoZone Supply Chain,USA,C026,Quick Fix Automotive,USA,17000,USD,2025-10-09,2025-12-08,27,pending,distributor_to_repair
+INV-1187,C021,AutoZone Supply Chain,USA,C026,Quick Fix Automotive,USA,22000,USD,2025-09-18,2025-11-17,6,pending,distributor_to_repair
+INV-1188,C021,AutoZone Supply Chain,USA,C026,Quick Fix Automotive,USA,11000,USD,2025-10-25,2025-12-24,43,pending,distributor_to_repair
+INV-1189,C021,AutoZone Supply Chain,USA,C026,Quick Fix Automotive,USA,17000,USD,2025-09-24,2025-11-23,12,pending,distributor_to_repair
+INV-1190,C021,AutoZone Supply Chain,USA,C026,Quick Fix Automotive,USA,24000,USD,2025-11-13,2026-01-12,62,pending,distributor_to_repair
+INV-1191,C021,AutoZone Supply Chain,USA,C026,Quick Fix Automotive,USA,14000,USD,2025-10-23,2025-12-22,41,pending,distributor_to_repair
+INV-1192,C023,Regional Auto Parts,Mexico,C026,Quick Fix Automotive,USA,5000,USD,2025-10-10,2025-12-09,28,pending,distributor_to_repair
+INV-1193,C023,Regional Auto Parts,Mexico,C026,Quick Fix Automotive,USA,14000,USD,2025-09-28,2025-11-27,16,pending,distributor_to_repair
+INV-1194,C023,Regional Auto Parts,Mexico,C026,Quick Fix Automotive,USA,18000,USD,2025-11-15,2026-01-14,64,pending,distributor_to_repair
+INV-1195,C023,Regional Auto Parts,Mexico,C026,Quick Fix Automotive,USA,24000,USD,2025-11-24,2026-01-23,73,pending,distributor_to_repair
+INV-1196,C023,Regional Auto Parts,Mexico,C026,Quick Fix Automotive,USA,15000,USD,2025-10-31,2025-12-30,49,pending,distributor_to_repair
+INV-1197,C023,Regional Auto Parts,Mexico,C026,Quick Fix Automotive,USA,19000,USD,2025-10-28,2025-12-27,46,pending,distributor_to_repair
+INV-1198,C023,Regional Auto Parts,Mexico,C026,Quick Fix Automotive,USA,11000,USD,2025-11-06,2026-01-05,55,pending,distributor_to_repair
+INV-1199,C023,Regional Auto Parts,Mexico,C026,Quick Fix Automotive,USA,20000,USD,2025-09-23,2025-11-22,11,pending,distributor_to_repair
+INV-1200,C022,Parts Distribution Network,USA,C026,Quick Fix Automotive,USA,14000,USD,2025-11-06,2026-01-05,55,pending,distributor_to_repair
+INV-1201,C022,Parts Distribution Network,USA,C026,Quick Fix Automotive,USA,25000,USD,2025-11-20,2026-01-19,69,pending,distributor_to_repair
+INV-1202,C022,Parts Distribution Network,USA,C026,Quick Fix Automotive,USA,15000,USD,2025-09-13,2025-11-12,1,pending,distributor_to_repair
+INV-1203,C022,Parts Distribution Network,USA,C026,Quick Fix Automotive,USA,12000,USD,2025-10-11,2025-12-10,29,pending,distributor_to_repair
+INV-1204,C022,Parts Distribution Network,USA,C027,Professional Auto Service,Mexico,6000,USD,2025-10-03,2025-12-02,21,pending,distributor_to_repair
+INV-1205,C022,Parts Distribution Network,USA,C027,Professional Auto Service,Mexico,20000,USD,2025-11-19,2026-01-18,68,pending,distributor_to_repair
+INV-1206,C022,Parts Distribution Network,USA,C027,Professional Auto Service,Mexico,7000,USD,2025-10-30,2025-12-29,48,pending,distributor_to_repair
+INV-1207,C022,Parts Distribution Network,USA,C027,Professional Auto Service,Mexico,18000,USD,2025-11-21,2026-01-20,70,pending,distributor_to_repair
+INV-1208,C021,AutoZone Supply Chain,USA,C027,Professional Auto Service,Mexico,11000,USD,2025-10-21,2025-12-20,39,pending,distributor_to_repair
+INV-1209,C021,AutoZone Supply Chain,USA,C027,Professional Auto Service,Mexico,20000,USD,2025-10-23,2025-12-22,41,pending,distributor_to_repair
+INV-1210,C021,AutoZone Supply Chain,USA,C027,Professional Auto Service,Mexico,12000,USD,2025-09-20,2025-11-19,8,pending,distributor_to_repair
+INV-1211,C021,AutoZone Supply Chain,USA,C027,Professional Auto Service,Mexico,25000,USD,2025-09-02,2025-11-01,-10,overdue,distributor_to_repair
+INV-1212,C021,AutoZone Supply Chain,USA,C027,Professional Auto Service,Mexico,8000,USD,2025-10-26,2025-12-25,44,pending,distributor_to_repair
+INV-1213,C021,AutoZone Supply Chain,USA,C027,Professional Auto Service,Mexico,12000,USD,2025-09-24,2025-11-23,12,pending,distributor_to_repair
+INV-1214,C021,AutoZone Supply Chain,USA,C027,Professional Auto Service,Mexico,21000,USD,2025-10-31,2025-12-30,49,pending,distributor_to_repair
+INV-1215,C021,AutoZone Supply Chain,USA,C027,Professional Auto Service,Mexico,6000,USD,2025-11-12,2026-01-11,61,pending,distributor_to_repair
+INV-1216,C021,AutoZone Supply Chain,USA,C028,Express Car Care,USA,19000,USD,2025-11-26,2026-01-25,75,pending,distributor_to_repair
+INV-1217,C021,AutoZone Supply Chain,USA,C028,Express Car Care,USA,21000,USD,2025-11-12,2026-01-11,61,pending,distributor_to_repair
+INV-1218,C021,AutoZone Supply Chain,USA,C028,Express Car Care,USA,24000,USD,2025-10-12,2025-12-11,30,pending,distributor_to_repair
+INV-1219,C021,AutoZone Supply Chain,USA,C028,Express Car Care,USA,19000,USD,2025-11-19,2026-01-18,68,pending,distributor_to_repair
+INV-1220,C021,AutoZone Supply Chain,USA,C028,Express Car Care,USA,21000,USD,2025-10-26,2025-12-25,44,pending,distributor_to_repair
+INV-1221,C022,Parts Distribution Network,USA,C028,Express Car Care,USA,19000,USD,2025-09-22,2025-11-21,10,pending,distributor_to_repair
+INV-1222,C022,Parts Distribution Network,USA,C028,Express Car Care,USA,20000,USD,2025-10-29,2025-12-28,47,pending,distributor_to_repair
+INV-1223,C022,Parts Distribution Network,USA,C028,Express Car Care,USA,13000,USD,2025-10-03,2025-12-02,21,pending,distributor_to_repair
+INV-1224,C022,Parts Distribution Network,USA,C028,Express Car Care,USA,25000,USD,2025-10-07,2025-12-06,25,pending,distributor_to_repair
+INV-1225,C022,Parts Distribution Network,USA,C028,Express Car Care,USA,21000,USD,2025-11-03,2026-01-02,52,pending,distributor_to_repair
+INV-1226,C022,Parts Distribution Network,USA,C028,Express Car Care,USA,25000,USD,2025-10-02,2025-12-01,20,pending,distributor_to_repair
+INV-1227,C022,Parts Distribution Network,USA,C028,Express Car Care,USA,13000,USD,2025-10-28,2025-12-27,46,pending,distributor_to_repair
+INV-1228,C022,Parts Distribution Network,USA,C028,Express Car Care,USA,7000,USD,2025-10-08,2025-12-07,26,pending,distributor_to_repair
+INV-1229,C023,Regional Auto Parts,Mexico,C029,Elite Auto Works,USA,22000,USD,2025-09-12,2025-11-11,0,pending,distributor_to_repair
+INV-1230,C023,Regional Auto Parts,Mexico,C029,Elite Auto Works,USA,9000,USD,2025-09-21,2025-11-20,9,pending,distributor_to_repair
+INV-1231,C023,Regional Auto Parts,Mexico,C029,Elite Auto Works,USA,12000,USD,2025-10-21,2025-12-20,39,pending,distributor_to_repair
+INV-1232,C023,Regional Auto Parts,Mexico,C029,Elite Auto Works,USA,9000,USD,2025-09-29,2025-11-28,17,pending,distributor_to_repair
+INV-1233,C023,Regional Auto Parts,Mexico,C029,Elite Auto Works,USA,7000,USD,2025-10-25,2025-12-24,43,pending,distributor_to_repair
+INV-1234,C023,Regional Auto Parts,Mexico,C029,Elite Auto Works,USA,18000,USD,2025-10-14,2025-12-13,32,pending,distributor_to_repair
+INV-1235,C022,Parts Distribution Network,USA,C029,Elite Auto Works,USA,19000,USD,2025-10-25,2025-12-24,43,pending,distributor_to_repair
+INV-1236,C022,Parts Distribution Network,USA,C029,Elite Auto Works,USA,6000,USD,2025-09-28,2025-11-27,16,pending,distributor_to_repair
+INV-1237,C022,Parts Distribution Network,USA,C029,Elite Auto Works,USA,18000,USD,2025-10-21,2025-12-20,39,pending,distributor_to_repair
+INV-1238,C022,Parts Distribution Network,USA,C029,Elite Auto Works,USA,23000,USD,2025-09-04,2025-11-03,-8,overdue,distributor_to_repair
+INV-1239,C022,Parts Distribution Network,USA,C029,Elite Auto Works,USA,23000,USD,2025-10-20,2025-12-19,38,pending,distributor_to_repair
+INV-1240,C022,Parts Distribution Network,USA,C029,Elite Auto Works,USA,20000,USD,2025-09-02,2025-11-01,-10,overdue,distributor_to_repair
+INV-1241,C022,Parts Distribution Network,USA,C029,Elite Auto Works,USA,16000,USD,2025-10-10,2025-12-09,28,pending,distributor_to_repair
+INV-1242,C022,Parts Distribution Network,USA,C029,Elite Auto Works,USA,17000,USD,2025-10-25,2025-12-24,43,pending,distributor_to_repair
+INV-1243,C024,Import Parts Depot,USA,C030,Family Auto Repair,Mexico,18000,USD,2025-11-03,2026-01-02,52,pending,distributor_to_repair
+INV-1244,C024,Import Parts Depot,USA,C030,Family Auto Repair,Mexico,5000,USD,2025-10-21,2025-12-20,39,pending,distributor_to_repair
+INV-1245,C024,Import Parts Depot,USA,C030,Family Auto Repair,Mexico,15000,USD,2025-11-26,2026-01-25,75,pending,distributor_to_repair
+INV-1246,C024,Import Parts Depot,USA,C030,Family Auto Repair,Mexico,17000,USD,2025-09-23,2025-11-22,11,pending,distributor_to_repair
+INV-1247,C024,Import Parts Depot,USA,C030,Family Auto Repair,Mexico,19000,USD,2025-09-18,2025-11-17,6,pending,distributor_to_repair
+INV-1248,C024,Import Parts Depot,USA,C030,Family Auto Repair,Mexico,24000,USD,2025-11-09,2026-01-08,58,pending,distributor_to_repair
+INV-1249,C021,AutoZone Supply Chain,USA,C030,Family Auto Repair,Mexico,17000,USD,2025-11-16,2026-01-15,65,pending,distributor_to_repair
+INV-1250,C021,AutoZone Supply Chain,USA,C030,Family Auto Repair,Mexico,23000,USD,2025-11-25,2026-01-24,74,pending,distributor_to_repair
+INV-1251,C021,AutoZone Supply Chain,USA,C030,Family Auto Repair,Mexico,5000,USD,2025-09-12,2025-11-11,0,pending,distributor_to_repair
+INV-1252,C021,AutoZone Supply Chain,USA,C030,Family Auto Repair,Mexico,25000,USD,2025-10-26,2025-12-25,44,pending,distributor_to_repair
+INV-1253,C007,ElectroTech Components,South Korea,C024,Import Parts Depot,USA,53000,USD,2025-09-08,2025-11-07,-4,overdue,tier2_to_distributor_direct
+INV-1254,C009,Rubber & Plastics Co,Mexico,C024,Import Parts Depot,USA,71000,USD,2025-09-29,2025-11-28,17,pending,tier2_to_distributor_direct
+INV-1255,C012,Filter Tech International,Japan,C023,Regional Auto Parts,Mexico,73000,USD,2025-10-20,2025-12-19,38,pending,tier2_to_distributor_direct
+INV-1256,C009,Rubber & Plastics Co,Mexico,C024,Import Parts Depot,USA,62000,USD,2025-09-12,2025-11-11,0,pending,tier2_to_distributor_direct
+INV-1257,C012,Filter Tech International,Japan,C021,AutoZone Supply Chain,USA,99000,USD,2025-09-08,2025-11-07,-4,overdue,tier2_to_distributor_direct
+INV-1258,C010,Bearing Works Ltd,Germany,C022,Parts Distribution Network,USA,38000,USD,2025-11-24,2026-01-23,73,pending,tier2_to_distributor_direct
+INV-1259,C005,Precision Parts Inc,Mexico,C021,AutoZone Supply Chain,USA,61000,USD,2025-09-27,2025-11-26,15,pending,tier2_to_distributor_direct
+INV-1260,C005,Precision Parts Inc,Mexico,C022,Parts Distribution Network,USA,60000,USD,2025-09-18,2025-11-17,6,pending,tier2_to_distributor_direct
+INV-1261,C012,Filter Tech International,Japan,C021,AutoZone Supply Chain,USA,57000,USD,2025-10-31,2025-12-30,49,pending,tier2_to_distributor_direct
+INV-1262,C009,Rubber & Plastics Co,Mexico,C023,Regional Auto Parts,Mexico,51000,USD,2025-11-18,2026-01-17,67,pending,tier2_to_distributor_direct
+INV-1263,C006,AutoMetal Solutions,USA,C022,Parts Distribution Network,USA,69000,USD,2025-09-15,2025-11-14,3,pending,tier2_to_distributor_direct
+INV-1264,C005,Precision Parts Inc,Mexico,C023,Regional Auto Parts,Mexico,78000,USD,2025-10-22,2025-12-21,40,pending,tier2_to_distributor_direct
+INV-1265,C008,DriveShaft Specialists,USA,C021,AutoZone Supply Chain,USA,61000,USD,2025-09-15,2025-11-14,3,pending,tier2_to_distributor_direct
+INV-1266,C009,Rubber & Plastics Co,Mexico,C021,AutoZone Supply Chain,USA,35000,USD,2025-10-16,2025-12-15,34,pending,tier2_to_distributor_direct
+INV-1267,C011,Brake Systems Pro,USA,C023,Regional Auto Parts,Mexico,38000,USD,2025-11-05,2026-01-04,54,pending,tier2_to_distributor_direct
+INV-1268,C005,Precision Parts Inc,Mexico,C003,PowerTrain Industries,Japan,36000,USD,2025-11-03,2026-01-02,52,pending,tier2_services_to_tier1
+INV-1269,C011,Brake Systems Pro,USA,C001,Apex Auto Components,USA,33000,USD,2025-11-22,2026-01-21,71,pending,tier2_services_to_tier1
+INV-1270,C007,ElectroTech Components,South Korea,C004,Summit Manufacturing,USA,37000,USD,2025-09-24,2025-11-23,12,pending,tier2_services_to_tier1
+INV-1271,C012,Filter Tech International,Japan,C003,PowerTrain Industries,Japan,39000,USD,2025-10-27,2025-12-26,45,pending,tier2_services_to_tier1
+INV-1272,C010,Bearing Works Ltd,Germany,C003,PowerTrain Industries,Japan,25000,USD,2025-09-13,2025-11-12,1,pending,tier2_services_to_tier1
+INV-1273,C012,Filter Tech International,Japan,C003,PowerTrain Industries,Japan,25000,USD,2025-10-31,2025-12-30,49,pending,tier2_services_to_tier1
+INV-1274,C010,Bearing Works Ltd,Germany,C004,Summit Manufacturing,USA,11000,USD,2025-11-04,2026-01-03,53,pending,tier2_services_to_tier1
+INV-1275,C007,ElectroTech Components,South Korea,C003,PowerTrain Industries,Japan,41000,USD,2025-09-29,2025-11-28,17,pending,tier2_services_to_tier1
+INV-1276,C017,Fastener Specialists,USA,C010,Bearing Works Ltd,Germany,15000,USD,2025-10-07,2025-12-06,25,pending,tier3_services_to_tier2
+INV-1277,C013,Steel Supply Corp,USA,C009,Rubber & Plastics Co,Mexico,21000,USD,2025-09-26,2025-11-25,14,pending,tier3_services_to_tier2
+INV-1278,C016,Electronics Parts Co,South Korea,C006,AutoMetal Solutions,USA,28000,USD,2025-10-24,2025-12-23,42,pending,tier3_services_to_tier2
+INV-1279,C016,Electronics Parts Co,South Korea,C012,Filter Tech International,Japan,27000,USD,2025-11-01,2025-12-31,50,pending,tier3_services_to_tier2
+INV-1280,C020,Circuit Board Mfg,South Korea,C012,Filter Tech International,Japan,30000,USD,2025-09-04,2025-11-03,-8,overdue,tier3_services_to_tier2
+INV-1281,C017,Fastener Specialists,USA,C006,AutoMetal Solutions,USA,12000,USD,2025-10-23,2025-12-22,41,pending,tier3_services_to_tier2
+INV-1282,C017,Fastener Specialists,USA,C008,DriveShaft Specialists,USA,26000,USD,2025-11-15,2026-01-14,64,pending,tier3_services_to_tier2
+INV-1283,C020,Circuit Board Mfg,South Korea,C010,Bearing Works Ltd,Germany,22000,USD,2025-11-08,2026-01-07,57,pending,tier3_services_to_tier2
+INV-1284,C019,Precision Machining,Germany,C010,Bearing Works Ltd,Germany,28000,USD,2025-11-11,2026-01-10,60,pending,tier3_services_to_tier2
+INV-1285,C018,Rubber Raw Materials,Mexico,C010,Bearing Works Ltd,Germany,27000,USD,2025-10-30,2025-12-29,48,pending,tier3_services_to_tier2
+INV-1286,C023,Regional Auto Parts,Mexico,C003,PowerTrain Industries,Japan,36000,USD,2025-10-01,2025-11-30,19,pending,distributor_warranty_to_tier1
+INV-1287,C021,AutoZone Supply Chain,USA,C002,TechDrive Systems,Germany,40000,USD,2025-09-17,2025-11-16,5,pending,distributor_warranty_to_tier1
+INV-1288,C022,Parts Distribution Network,USA,C002,TechDrive Systems,Germany,33000,USD,2025-11-02,2026-01-01,51,pending,distributor_warranty_to_tier1
+INV-1289,C023,Regional Auto Parts,Mexico,C003,PowerTrain Industries,Japan,26000,USD,2025-09-26,2025-11-25,14,pending,distributor_warranty_to_tier1
+INV-1290,C023,Regional Auto Parts,Mexico,C002,TechDrive Systems,Germany,43000,USD,2025-09-24,2025-11-23,12,pending,distributor_warranty_to_tier1
+INV-1291,C023,Regional Auto Parts,Mexico,C001,Apex Auto Components,USA,65000,USD,2025-11-09,2026-01-08,58,pending,distributor_warranty_to_tier1

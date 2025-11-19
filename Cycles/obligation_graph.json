@@ -1,0 +1,1938 @@
+{
+  "nodes": [
+    {
+      "id": "C001",
+      "name": "Apex Auto Components",
+      "type": "tier1",
+      "country": "USA"
+    },
+    {
+      "id": "C002",
+      "name": "TechDrive Systems",
+      "type": "tier1",
+      "country": "Germany"
+    },
+    {
+      "id": "C003",
+      "name": "PowerTrain Industries",
+      "type": "tier1",
+      "country": "Japan"
+    },
+    {
+      "id": "C004",
+      "name": "Summit Manufacturing",
+      "type": "tier1",
+      "country": "USA"
+    },
+    {
+      "id": "C005",
+      "name": "Precision Parts Inc",
+      "type": "tier2",
+      "country": "Mexico"
+    },
+    {
+      "id": "C006",
+      "name": "AutoMetal Solutions",
+      "type": "tier2",
+      "country": "USA"
+    },
+    {
+      "id": "C007",
+      "name": "ElectroTech Components",
+      "type": "tier2",
+      "country": "South Korea"
+    },
+    {
+      "id": "C008",
+      "name": "DriveShaft Specialists",
+      "type": "tier2",
+      "country": "USA"
+    },
+    {
+      "id": "C009",
+      "name": "Rubber & Plastics Co",
+      "type": "tier2",
+      "country": "Mexico"
+    },
+    {
+      "id": "C010",
+      "name": "Bearing Works Ltd",
+      "type": "tier2",
+      "country": "Germany"
+    },
+    {
+      "id": "C011",
+      "name": "Brake Systems Pro",
+      "type": "tier2",
+      "country": "USA"
+    },
+    {
+      "id": "C012",
+      "name": "Filter Tech International",
+      "type": "tier2",
+      "country": "Japan"
+    },
+    {
+      "id": "C013",
+      "name": "Steel Supply Corp",
+      "type": "tier3",
+      "country": "USA"
+    },
+    {
+      "id": "C014",
+      "name": "Aluminum Works",
+      "type": "tier3",
+      "country": "Mexico"
+    },
+    {
+      "id": "C015",
+      "name": "Polymer Products",
+      "type": "tier3",
+      "country": "USA"
+    },
+    {
+      "id": "C016",
+      "name": "Electronics Parts Co",
+      "type": "tier3",
+      "country": "South Korea"
+    },
+    {
+      "id": "C017",
+      "name": "Fastener Specialists",
+      "type": "tier3",
+      "country": "USA"
+    },
+    {
+      "id": "C018",
+      "name": "Rubber Raw Materials",
+      "type": "tier3",
+      "country": "Mexico"
+    },
+    {
+      "id": "C019",
+      "name": "Precision Machining",
+      "type": "tier3",
+      "country": "Germany"
+    },
+    {
+      "id": "C020",
+      "name": "Circuit Board Mfg",
+      "type": "tier3",
+      "country": "South Korea"
+    },
+    {
+      "id": "C021",
+      "name": "AutoZone Supply Chain",
+      "type": "distributor",
+      "country": "USA"
+    },
+    {
+      "id": "C022",
+      "name": "Parts Distribution Network",
+      "type": "distributor",
+      "country": "USA"
+    },
+    {
+      "id": "C023",
+      "name": "Regional Auto Parts",
+      "type": "distributor",
+      "country": "Mexico"
+    },
+    {
+      "id": "C024",
+      "name": "Import Parts Depot",
+      "type": "distributor",
+      "country": "USA"
+    },
+    {
+      "id": "C025",
+      "name": "Metro Auto Repair",
+      "type": "repair",
+      "country": "USA"
+    },
+    {
+      "id": "C026",
+      "name": "Quick Fix Automotive",
+      "type": "repair",
+      "country": "USA"
+    },
+    {
+      "id": "C027",
+      "name": "Professional Auto Service",
+      "type": "repair",
+      "country": "Mexico"
+    },
+    {
+      "id": "C028",
+      "name": "Express Car Care",
+      "type": "repair",
+      "country": "USA"
+    },
+    {
+      "id": "C029",
+      "name": "Elite Auto Works",
+      "type": "repair",
+      "country": "USA"
+    },
+    {
+      "id": "C030",
+      "name": "Family Auto Repair",
+      "type": "repair",
+      "country": "Mexico"
+    }
+  ],
+  "edges": [
+    {
+      "source": "C014",
+      "target": "C005",
+      "amount": 43000,
+      "invoice_id": "INV-1000"
+    },
+    {
+      "source": "C013",
+      "target": "C005",
+      "amount": 28000,
+      "invoice_id": "INV-1001"
+    },
+    {
+      "source": "C013",
+      "target": "C005",
+      "amount": 26000,
+      "invoice_id": "INV-1002"
+    },
+    {
+      "source": "C013",
+      "target": "C005",
+      "amount": 69000,
+      "invoice_id": "INV-1003"
+    },
+    {
+      "source": "C018",
+      "target": "C005",
+      "amount": 26000,
+      "invoice_id": "INV-1004"
+    },
+    {
+      "source": "C015",
+      "target": "C005",
+      "amount": 79000,
+      "invoice_id": "INV-1005"
+    },
+    {
+      "source": "C016",
+      "target": "C006",
+      "amount": 68000,
+      "invoice_id": "INV-1006"
+    },
+    {
+      "source": "C016",
+      "target": "C006",
+      "amount": 72000,
+      "invoice_id": "INV-1007"
+    },
+    {
+      "source": "C016",
+      "target": "C006",
+      "amount": 50000,
+      "invoice_id": "INV-1008"
+    },
+    {
+      "source": "C018",
+      "target": "C006",
+      "amount": 69000,
+      "invoice_id": "INV-1009"
+    },
+    {
+      "source": "C015",
+      "target": "C007",
+      "amount": 26000,
+      "invoice_id": "INV-1010"
+    },
+    {
+      "source": "C014",
+      "target": "C007",
+      "amount": 60000,
+      "invoice_id": "INV-1011"
+    },
+    {
+      "source": "C020",
+      "target": "C007",
+      "amount": 48000,
+      "invoice_id": "INV-1012"
+    },
+    {
+      "source": "C020",
+      "target": "C007",
+      "amount": 73000,
+      "invoice_id": "INV-1013"
+    },
+    {
+      "source": "C020",
+      "target": "C007",
+      "amount": 30000,
+      "invoice_id": "INV-1014"
+    },
+    {
+      "source": "C017",
+      "target": "C008",
+      "amount": 61000,
+      "invoice_id": "INV-1015"
+    },
+    {
+      "source": "C017",
+      "target": "C008",
+      "amount": 39000,
+      "invoice_id": "INV-1016"
+    },
+    {
+      "source": "C017",
+      "target": "C008",
+      "amount": 20000,
+      "invoice_id": "INV-1017"
+    },
+    {
+      "source": "C019",
+      "target": "C008",
+      "amount": 52000,
+      "invoice_id": "INV-1018"
+    },
+    {
+      "source": "C014",
+      "target": "C009",
+      "amount": 73000,
+      "invoice_id": "INV-1019"
+    },
+    {
+      "source": "C014",
+      "target": "C009",
+      "amount": 61000,
+      "invoice_id": "INV-1020"
+    },
+    {
+      "source": "C016",
+      "target": "C009",
+      "amount": 60000,
+      "invoice_id": "INV-1021"
+    },
+    {
+      "source": "C016",
+      "target": "C009",
+      "amount": 49000,
+      "invoice_id": "INV-1022"
+    },
+    {
+      "source": "C015",
+      "target": "C010",
+      "amount": 46000,
+      "invoice_id": "INV-1023"
+    },
+    {
+      "source": "C015",
+      "target": "C010",
+      "amount": 74000,
+      "invoice_id": "INV-1024"
+    },
+    {
+      "source": "C015",
+      "target": "C010",
+      "amount": 49000,
+      "invoice_id": "INV-1025"
+    },
+    {
+      "source": "C017",
+      "target": "C010",
+      "amount": 43000,
+      "invoice_id": "INV-1026"
+    },
+    {
+      "source": "C017",
+      "target": "C010",
+      "amount": 22000,
+      "invoice_id": "INV-1027"
+    },
+    {
+      "source": "C017",
+      "target": "C010",
+      "amount": 19000,
+      "invoice_id": "INV-1028"
+    },
+    {
+      "source": "C017",
+      "target": "C011",
+      "amount": 55000,
+      "invoice_id": "INV-1029"
+    },
+    {
+      "source": "C017",
+      "target": "C011",
+      "amount": 78000,
+      "invoice_id": "INV-1030"
+    },
+    {
+      "source": "C017",
+      "target": "C011",
+      "amount": 73000,
+      "invoice_id": "INV-1031"
+    },
+    {
+      "source": "C013",
+      "target": "C011",
+      "amount": 32000,
+      "invoice_id": "INV-1032"
+    },
+    {
+      "source": "C013",
+      "target": "C011",
+      "amount": 48000,
+      "invoice_id": "INV-1033"
+    },
+    {
+      "source": "C014",
+      "target": "C011",
+      "amount": 66000,
+      "invoice_id": "INV-1034"
+    },
+    {
+      "source": "C014",
+      "target": "C011",
+      "amount": 43000,
+      "invoice_id": "INV-1035"
+    },
+    {
+      "source": "C020",
+      "target": "C012",
+      "amount": 35000,
+      "invoice_id": "INV-1036"
+    },
+    {
+      "source": "C013",
+      "target": "C012",
+      "amount": 23000,
+      "invoice_id": "INV-1037"
+    },
+    {
+      "source": "C013",
+      "target": "C012",
+      "amount": 63000,
+      "invoice_id": "INV-1038"
+    },
+    {
+      "source": "C013",
+      "target": "C012",
+      "amount": 74000,
+      "invoice_id": "INV-1039"
+    },
+    {
+      "source": "C019",
+      "target": "C012",
+      "amount": 16000,
+      "invoice_id": "INV-1040"
+    },
+    {
+      "source": "C019",
+      "target": "C012",
+      "amount": 49000,
+      "invoice_id": "INV-1041"
+    },
+    {
+      "source": "C018",
+      "target": "C012",
+      "amount": 29000,
+      "invoice_id": "INV-1042"
+    },
+    {
+      "source": "C018",
+      "target": "C012",
+      "amount": 70000,
+      "invoice_id": "INV-1043"
+    },
+    {
+      "source": "C005",
+      "target": "C001",
+      "amount": 95000,
+      "invoice_id": "INV-1044"
+    },
+    {
+      "source": "C005",
+      "target": "C001",
+      "amount": 77000,
+      "invoice_id": "INV-1045"
+    },
+    {
+      "source": "C005",
+      "target": "C001",
+      "amount": 126000,
+      "invoice_id": "INV-1046"
+    },
+    {
+      "source": "C005",
+      "target": "C001",
+      "amount": 179000,
+      "invoice_id": "INV-1047"
+    },
+    {
+      "source": "C010",
+      "target": "C001",
+      "amount": 89000,
+      "invoice_id": "INV-1048"
+    },
+    {
+      "source": "C010",
+      "target": "C001",
+      "amount": 91000,
+      "invoice_id": "INV-1049"
+    },
+    {
+      "source": "C011",
+      "target": "C001",
+      "amount": 50000,
+      "invoice_id": "INV-1050"
+    },
+    {
+      "source": "C011",
+      "target": "C001",
+      "amount": 132000,
+      "invoice_id": "INV-1051"
+    },
+    {
+      "source": "C011",
+      "target": "C001",
+      "amount": 54000,
+      "invoice_id": "INV-1052"
+    },
+    {
+      "source": "C011",
+      "target": "C001",
+      "amount": 142000,
+      "invoice_id": "INV-1053"
+    },
+    {
+      "source": "C007",
+      "target": "C001",
+      "amount": 64000,
+      "invoice_id": "INV-1054"
+    },
+    {
+      "source": "C007",
+      "target": "C001",
+      "amount": 195000,
+      "invoice_id": "INV-1055"
+    },
+    {
+      "source": "C012",
+      "target": "C002",
+      "amount": 82000,
+      "invoice_id": "INV-1056"
+    },
+    {
+      "source": "C012",
+      "target": "C002",
+      "amount": 171000,
+      "invoice_id": "INV-1057"
+    },
+    {
+      "source": "C012",
+      "target": "C002",
+      "amount": 92000,
+      "invoice_id": "INV-1058"
+    },
+    {
+      "source": "C012",
+      "target": "C002",
+      "amount": 185000,
+      "invoice_id": "INV-1059"
+    },
+    {
+      "source": "C011",
+      "target": "C002",
+      "amount": 104000,
+      "invoice_id": "INV-1060"
+    },
+    {
+      "source": "C011",
+      "target": "C002",
+      "amount": 101000,
+      "invoice_id": "INV-1061"
+    },
+    {
+      "source": "C011",
+      "target": "C002",
+      "amount": 152000,
+      "invoice_id": "INV-1062"
+    },
+    {
+      "source": "C005",
+      "target": "C002",
+      "amount": 145000,
+      "invoice_id": "INV-1063"
+    },
+    {
+      "source": "C005",
+      "target": "C002",
+      "amount": 182000,
+      "invoice_id": "INV-1064"
+    },
+    {
+      "source": "C005",
+      "target": "C002",
+      "amount": 80000,
+      "invoice_id": "INV-1065"
+    },
+    {
+      "source": "C005",
+      "target": "C002",
+      "amount": 107000,
+      "invoice_id": "INV-1066"
+    },
+    {
+      "source": "C005",
+      "target": "C003",
+      "amount": 106000,
+      "invoice_id": "INV-1067"
+    },
+    {
+      "source": "C005",
+      "target": "C003",
+      "amount": 68000,
+      "invoice_id": "INV-1068"
+    },
+    {
+      "source": "C005",
+      "target": "C003",
+      "amount": 65000,
+      "invoice_id": "INV-1069"
+    },
+    {
+      "source": "C005",
+      "target": "C003",
+      "amount": 67000,
+      "invoice_id": "INV-1070"
+    },
+    {
+      "source": "C009",
+      "target": "C003",
+      "amount": 68000,
+      "invoice_id": "INV-1071"
+    },
+    {
+      "source": "C009",
+      "target": "C003",
+      "amount": 110000,
+      "invoice_id": "INV-1072"
+    },
+    {
+      "source": "C009",
+      "target": "C003",
+      "amount": 174000,
+      "invoice_id": "INV-1073"
+    },
+    {
+      "source": "C011",
+      "target": "C003",
+      "amount": 83000,
+      "invoice_id": "INV-1074"
+    },
+    {
+      "source": "C011",
+      "target": "C003",
+      "amount": 197000,
+      "invoice_id": "INV-1075"
+    },
+    {
+      "source": "C011",
+      "target": "C003",
+      "amount": 112000,
+      "invoice_id": "INV-1076"
+    },
+    {
+      "source": "C011",
+      "target": "C003",
+      "amount": 154000,
+      "invoice_id": "INV-1077"
+    },
+    {
+      "source": "C006",
+      "target": "C003",
+      "amount": 74000,
+      "invoice_id": "INV-1078"
+    },
+    {
+      "source": "C006",
+      "target": "C003",
+      "amount": 160000,
+      "invoice_id": "INV-1079"
+    },
+    {
+      "source": "C011",
+      "target": "C004",
+      "amount": 75000,
+      "invoice_id": "INV-1080"
+    },
+    {
+      "source": "C011",
+      "target": "C004",
+      "amount": 153000,
+      "invoice_id": "INV-1081"
+    },
+    {
+      "source": "C011",
+      "target": "C004",
+      "amount": 77000,
+      "invoice_id": "INV-1082"
+    },
+    {
+      "source": "C011",
+      "target": "C004",
+      "amount": 99000,
+      "invoice_id": "INV-1083"
+    },
+    {
+      "source": "C008",
+      "target": "C004",
+      "amount": 164000,
+      "invoice_id": "INV-1084"
+    },
+    {
+      "source": "C008",
+      "target": "C004",
+      "amount": 158000,
+      "invoice_id": "INV-1085"
+    },
+    {
+      "source": "C008",
+      "target": "C004",
+      "amount": 121000,
+      "invoice_id": "INV-1086"
+    },
+    {
+      "source": "C008",
+      "target": "C004",
+      "amount": 113000,
+      "invoice_id": "INV-1087"
+    },
+    {
+      "source": "C010",
+      "target": "C004",
+      "amount": 190000,
+      "invoice_id": "INV-1088"
+    },
+    {
+      "source": "C010",
+      "target": "C004",
+      "amount": 62000,
+      "invoice_id": "INV-1089"
+    },
+    {
+      "source": "C010",
+      "target": "C004",
+      "amount": 188000,
+      "invoice_id": "INV-1090"
+    },
+    {
+      "source": "C005",
+      "target": "C004",
+      "amount": 110000,
+      "invoice_id": "INV-1091"
+    },
+    {
+      "source": "C005",
+      "target": "C004",
+      "amount": 154000,
+      "invoice_id": "INV-1092"
+    },
+    {
+      "source": "C001",
+      "target": "C021",
+      "amount": 209000,
+      "invoice_id": "INV-1093"
+    },
+    {
+      "source": "C001",
+      "target": "C021",
+      "amount": 130000,
+      "invoice_id": "INV-1094"
+    },
+    {
+      "source": "C001",
+      "target": "C021",
+      "amount": 294000,
+      "invoice_id": "INV-1095"
+    },
+    {
+      "source": "C001",
+      "target": "C021",
+      "amount": 299000,
+      "invoice_id": "INV-1096"
+    },
+    {
+      "source": "C001",
+      "target": "C021",
+      "amount": 332000,
+      "invoice_id": "INV-1097"
+    },
+    {
+      "source": "C001",
+      "target": "C021",
+      "amount": 316000,
+      "invoice_id": "INV-1098"
+    },
+    {
+      "source": "C002",
+      "target": "C021",
+      "amount": 179000,
+      "invoice_id": "INV-1099"
+    },
+    {
+      "source": "C002",
+      "target": "C021",
+      "amount": 251000,
+      "invoice_id": "INV-1100"
+    },
+    {
+      "source": "C002",
+      "target": "C021",
+      "amount": 129000,
+      "invoice_id": "INV-1101"
+    },
+    {
+      "source": "C002",
+      "target": "C021",
+      "amount": 377000,
+      "invoice_id": "INV-1102"
+    },
+    {
+      "source": "C002",
+      "target": "C021",
+      "amount": 260000,
+      "invoice_id": "INV-1103"
+    },
+    {
+      "source": "C002",
+      "target": "C021",
+      "amount": 125000,
+      "invoice_id": "INV-1104"
+    },
+    {
+      "source": "C003",
+      "target": "C021",
+      "amount": 357000,
+      "invoice_id": "INV-1105"
+    },
+    {
+      "source": "C003",
+      "target": "C021",
+      "amount": 180000,
+      "invoice_id": "INV-1106"
+    },
+    {
+      "source": "C003",
+      "target": "C021",
+      "amount": 360000,
+      "invoice_id": "INV-1107"
+    },
+    {
+      "source": "C003",
+      "target": "C021",
+      "amount": 195000,
+      "invoice_id": "INV-1108"
+    },
+    {
+      "source": "C003",
+      "target": "C021",
+      "amount": 134000,
+      "invoice_id": "INV-1109"
+    },
+    {
+      "source": "C003",
+      "target": "C021",
+      "amount": 306000,
+      "invoice_id": "INV-1110"
+    },
+    {
+      "source": "C004",
+      "target": "C021",
+      "amount": 396000,
+      "invoice_id": "INV-1111"
+    },
+    {
+      "source": "C004",
+      "target": "C021",
+      "amount": 120000,
+      "invoice_id": "INV-1112"
+    },
+    {
+      "source": "C004",
+      "target": "C021",
+      "amount": 141000,
+      "invoice_id": "INV-1113"
+    },
+    {
+      "source": "C004",
+      "target": "C021",
+      "amount": 398000,
+      "invoice_id": "INV-1114"
+    },
+    {
+      "source": "C001",
+      "target": "C022",
+      "amount": 233000,
+      "invoice_id": "INV-1115"
+    },
+    {
+      "source": "C001",
+      "target": "C022",
+      "amount": 260000,
+      "invoice_id": "INV-1116"
+    },
+    {
+      "source": "C001",
+      "target": "C022",
+      "amount": 235000,
+      "invoice_id": "INV-1117"
+    },
+    {
+      "source": "C001",
+      "target": "C022",
+      "amount": 167000,
+      "invoice_id": "INV-1118"
+    },
+    {
+      "source": "C001",
+      "target": "C022",
+      "amount": 253000,
+      "invoice_id": "INV-1119"
+    },
+    {
+      "source": "C002",
+      "target": "C022",
+      "amount": 137000,
+      "invoice_id": "INV-1120"
+    },
+    {
+      "source": "C002",
+      "target": "C022",
+      "amount": 334000,
+      "invoice_id": "INV-1121"
+    },
+    {
+      "source": "C002",
+      "target": "C022",
+      "amount": 388000,
+      "invoice_id": "INV-1122"
+    },
+    {
+      "source": "C002",
+      "target": "C022",
+      "amount": 137000,
+      "invoice_id": "INV-1123"
+    },
+    {
+      "source": "C002",
+      "target": "C022",
+      "amount": 209000,
+      "invoice_id": "INV-1124"
+    },
+    {
+      "source": "C003",
+      "target": "C022",
+      "amount": 167000,
+      "invoice_id": "INV-1125"
+    },
+    {
+      "source": "C003",
+      "target": "C022",
+      "amount": 135000,
+      "invoice_id": "INV-1126"
+    },
+    {
+      "source": "C003",
+      "target": "C022",
+      "amount": 289000,
+      "invoice_id": "INV-1127"
+    },
+    {
+      "source": "C003",
+      "target": "C022",
+      "amount": 180000,
+      "invoice_id": "INV-1128"
+    },
+    {
+      "source": "C003",
+      "target": "C022",
+      "amount": 378000,
+      "invoice_id": "INV-1129"
+    },
+    {
+      "source": "C004",
+      "target": "C022",
+      "amount": 383000,
+      "invoice_id": "INV-1130"
+    },
+    {
+      "source": "C004",
+      "target": "C022",
+      "amount": 153000,
+      "invoice_id": "INV-1131"
+    },
+    {
+      "source": "C004",
+      "target": "C022",
+      "amount": 235000,
+      "invoice_id": "INV-1132"
+    },
+    {
+      "source": "C001",
+      "target": "C023",
+      "amount": 383000,
+      "invoice_id": "INV-1133"
+    },
+    {
+      "source": "C001",
+      "target": "C023",
+      "amount": 239000,
+      "invoice_id": "INV-1134"
+    },
+    {
+      "source": "C001",
+      "target": "C023",
+      "amount": 207000,
+      "invoice_id": "INV-1135"
+    },
+    {
+      "source": "C002",
+      "target": "C023",
+      "amount": 235000,
+      "invoice_id": "INV-1136"
+    },
+    {
+      "source": "C002",
+      "target": "C023",
+      "amount": 350000,
+      "invoice_id": "INV-1137"
+    },
+    {
+      "source": "C002",
+      "target": "C023",
+      "amount": 126000,
+      "invoice_id": "INV-1138"
+    },
+    {
+      "source": "C002",
+      "target": "C023",
+      "amount": 316000,
+      "invoice_id": "INV-1139"
+    },
+    {
+      "source": "C003",
+      "target": "C023",
+      "amount": 101000,
+      "invoice_id": "INV-1140"
+    },
+    {
+      "source": "C003",
+      "target": "C023",
+      "amount": 166000,
+      "invoice_id": "INV-1141"
+    },
+    {
+      "source": "C003",
+      "target": "C023",
+      "amount": 234000,
+      "invoice_id": "INV-1142"
+    },
+    {
+      "source": "C004",
+      "target": "C023",
+      "amount": 382000,
+      "invoice_id": "INV-1143"
+    },
+    {
+      "source": "C004",
+      "target": "C023",
+      "amount": 387000,
+      "invoice_id": "INV-1144"
+    },
+    {
+      "source": "C004",
+      "target": "C023",
+      "amount": 157000,
+      "invoice_id": "INV-1145"
+    },
+    {
+      "source": "C004",
+      "target": "C023",
+      "amount": 176000,
+      "invoice_id": "INV-1146"
+    },
+    {
+      "source": "C004",
+      "target": "C023",
+      "amount": 118000,
+      "invoice_id": "INV-1147"
+    },
+    {
+      "source": "C004",
+      "target": "C023",
+      "amount": 398000,
+      "invoice_id": "INV-1148"
+    },
+    {
+      "source": "C001",
+      "target": "C024",
+      "amount": 320000,
+      "invoice_id": "INV-1149"
+    },
+    {
+      "source": "C001",
+      "target": "C024",
+      "amount": 121000,
+      "invoice_id": "INV-1150"
+    },
+    {
+      "source": "C001",
+      "target": "C024",
+      "amount": 286000,
+      "invoice_id": "INV-1151"
+    },
+    {
+      "source": "C001",
+      "target": "C024",
+      "amount": 283000,
+      "invoice_id": "INV-1152"
+    },
+    {
+      "source": "C002",
+      "target": "C024",
+      "amount": 152000,
+      "invoice_id": "INV-1153"
+    },
+    {
+      "source": "C002",
+      "target": "C024",
+      "amount": 386000,
+      "invoice_id": "INV-1154"
+    },
+    {
+      "source": "C002",
+      "target": "C024",
+      "amount": 179000,
+      "invoice_id": "INV-1155"
+    },
+    {
+      "source": "C002",
+      "target": "C024",
+      "amount": 183000,
+      "invoice_id": "INV-1156"
+    },
+    {
+      "source": "C003",
+      "target": "C024",
+      "amount": 112000,
+      "invoice_id": "INV-1157"
+    },
+    {
+      "source": "C003",
+      "target": "C024",
+      "amount": 270000,
+      "invoice_id": "INV-1158"
+    },
+    {
+      "source": "C003",
+      "target": "C024",
+      "amount": 227000,
+      "invoice_id": "INV-1159"
+    },
+    {
+      "source": "C003",
+      "target": "C024",
+      "amount": 181000,
+      "invoice_id": "INV-1160"
+    },
+    {
+      "source": "C003",
+      "target": "C024",
+      "amount": 295000,
+      "invoice_id": "INV-1161"
+    },
+    {
+      "source": "C003",
+      "target": "C024",
+      "amount": 340000,
+      "invoice_id": "INV-1162"
+    },
+    {
+      "source": "C004",
+      "target": "C024",
+      "amount": 335000,
+      "invoice_id": "INV-1163"
+    },
+    {
+      "source": "C004",
+      "target": "C024",
+      "amount": 256000,
+      "invoice_id": "INV-1164"
+    },
+    {
+      "source": "C004",
+      "target": "C024",
+      "amount": 214000,
+      "invoice_id": "INV-1165"
+    },
+    {
+      "source": "C004",
+      "target": "C024",
+      "amount": 198000,
+      "invoice_id": "INV-1166"
+    },
+    {
+      "source": "C023",
+      "target": "C025",
+      "amount": 25000,
+      "invoice_id": "INV-1167"
+    },
+    {
+      "source": "C023",
+      "target": "C025",
+      "amount": 17000,
+      "invoice_id": "INV-1168"
+    },
+    {
+      "source": "C023",
+      "target": "C025",
+      "amount": 15000,
+      "invoice_id": "INV-1169"
+    },
+    {
+      "source": "C023",
+      "target": "C025",
+      "amount": 8000,
+      "invoice_id": "INV-1170"
+    },
+    {
+      "source": "C023",
+      "target": "C025",
+      "amount": 10000,
+      "invoice_id": "INV-1171"
+    },
+    {
+      "source": "C023",
+      "target": "C025",
+      "amount": 13000,
+      "invoice_id": "INV-1172"
+    },
+    {
+      "source": "C021",
+      "target": "C025",
+      "amount": 24000,
+      "invoice_id": "INV-1173"
+    },
+    {
+      "source": "C021",
+      "target": "C025",
+      "amount": 16000,
+      "invoice_id": "INV-1174"
+    },
+    {
+      "source": "C021",
+      "target": "C025",
+      "amount": 18000,
+      "invoice_id": "INV-1175"
+    },
+    {
+      "source": "C021",
+      "target": "C025",
+      "amount": 21000,
+      "invoice_id": "INV-1176"
+    },
+    {
+      "source": "C022",
+      "target": "C025",
+      "amount": 23000,
+      "invoice_id": "INV-1177"
+    },
+    {
+      "source": "C022",
+      "target": "C025",
+      "amount": 13000,
+      "invoice_id": "INV-1178"
+    },
+    {
+      "source": "C022",
+      "target": "C025",
+      "amount": 18000,
+      "invoice_id": "INV-1179"
+    },
+    {
+      "source": "C022",
+      "target": "C025",
+      "amount": 21000,
+      "invoice_id": "INV-1180"
+    },
+    {
+      "source": "C022",
+      "target": "C025",
+      "amount": 11000,
+      "invoice_id": "INV-1181"
+    },
+    {
+      "source": "C022",
+      "target": "C025",
+      "amount": 18000,
+      "invoice_id": "INV-1182"
+    },
+    {
+      "source": "C022",
+      "target": "C025",
+      "amount": 15000,
+      "invoice_id": "INV-1183"
+    },
+    {
+      "source": "C021",
+      "target": "C026",
+      "amount": 14000,
+      "invoice_id": "INV-1184"
+    },
+    {
+      "source": "C021",
+      "target": "C026",
+      "amount": 18000,
+      "invoice_id": "INV-1185"
+    },
+    {
+      "source": "C021",
+      "target": "C026",
+      "amount": 17000,
+      "invoice_id": "INV-1186"
+    },
+    {
+      "source": "C021",
+      "target": "C026",
+      "amount": 22000,
+      "invoice_id": "INV-1187"
+    },
+    {
+      "source": "C021",
+      "target": "C026",
+      "amount": 11000,
+      "invoice_id": "INV-1188"
+    },
+    {
+      "source": "C021",
+      "target": "C026",
+      "amount": 17000,
+      "invoice_id": "INV-1189"
+    },
+    {
+      "source": "C021",
+      "target": "C026",
+      "amount": 24000,
+      "invoice_id": "INV-1190"
+    },
+    {
+      "source": "C021",
+      "target": "C026",
+      "amount": 14000,
+      "invoice_id": "INV-1191"
+    },
+    {
+      "source": "C023",
+      "target": "C026",
+      "amount": 5000,
+      "invoice_id": "INV-1192"
+    },
+    {
+      "source": "C023",
+      "target": "C026",
+      "amount": 14000,
+      "invoice_id": "INV-1193"
+    },
+    {
+      "source": "C023",
+      "target": "C026",
+      "amount": 18000,
+      "invoice_id": "INV-1194"
+    },
+    {
+      "source": "C023",
+      "target": "C026",
+      "amount": 24000,
+      "invoice_id": "INV-1195"
+    },
+    {
+      "source": "C023",
+      "target": "C026",
+      "amount": 15000,
+      "invoice_id": "INV-1196"
+    },
+    {
+      "source": "C023",
+      "target": "C026",
+      "amount": 19000,
+      "invoice_id": "INV-1197"
+    },
+    {
+      "source": "C023",
+      "target": "C026",
+      "amount": 11000,
+      "invoice_id": "INV-1198"
+    },
+    {
+      "source": "C023",
+      "target": "C026",
+      "amount": 20000,
+      "invoice_id": "INV-1199"
+    },
+    {
+      "source": "C022",
+      "target": "C026",
+      "amount": 14000,
+      "invoice_id": "INV-1200"
+    },
+    {
+      "source": "C022",
+      "target": "C026",
+      "amount": 25000,
+      "invoice_id": "INV-1201"
+    },
+    {
+      "source": "C022",
+      "target": "C026",
+      "amount": 15000,
+      "invoice_id": "INV-1202"
+    },
+    {
+      "source": "C022",
+      "target": "C026",
+      "amount": 12000,
+      "invoice_id": "INV-1203"
+    },
+    {
+      "source": "C022",
+      "target": "C027",
+      "amount": 6000,
+      "invoice_id": "INV-1204"
+    },
+    {
+      "source": "C022",
+      "target": "C027",
+      "amount": 20000,
+      "invoice_id": "INV-1205"
+    },
+    {
+      "source": "C022",
+      "target": "C027",
+      "amount": 7000,
+      "invoice_id": "INV-1206"
+    },
+    {
+      "source": "C022",
+      "target": "C027",
+      "amount": 18000,
+      "invoice_id": "INV-1207"
+    },
+    {
+      "source": "C021",
+      "target": "C027",
+      "amount": 11000,
+      "invoice_id": "INV-1208"
+    },
+    {
+      "source": "C021",
+      "target": "C027",
+      "amount": 20000,
+      "invoice_id": "INV-1209"
+    },
+    {
+      "source": "C021",
+      "target": "C027",
+      "amount": 12000,
+      "invoice_id": "INV-1210"
+    },
+    {
+      "source": "C021",
+      "target": "C027",
+      "amount": 25000,
+      "invoice_id": "INV-1211"
+    },
+    {
+      "source": "C021",
+      "target": "C027",
+      "amount": 8000,
+      "invoice_id": "INV-1212"
+    },
+    {
+      "source": "C021",
+      "target": "C027",
+      "amount": 12000,
+      "invoice_id": "INV-1213"
+    },
+    {
+      "source": "C021",
+      "target": "C027",
+      "amount": 21000,
+      "invoice_id": "INV-1214"
+    },
+    {
+      "source": "C021",
+      "target": "C027",
+      "amount": 6000,
+      "invoice_id": "INV-1215"
+    },
+    {
+      "source": "C021",
+      "target": "C028",
+      "amount": 19000,
+      "invoice_id": "INV-1216"
+    },
+    {
+      "source": "C021",
+      "target": "C028",
+      "amount": 21000,
+      "invoice_id": "INV-1217"
+    },
+    {
+      "source": "C021",
+      "target": "C028",
+      "amount": 24000,
+      "invoice_id": "INV-1218"
+    },
+    {
+      "source": "C021",
+      "target": "C028",
+      "amount": 19000,
+      "invoice_id": "INV-1219"
+    },
+    {
+      "source": "C021",
+      "target": "C028",
+      "amount": 21000,
+      "invoice_id": "INV-1220"
+    },
+    {
+      "source": "C022",
+      "target": "C028",
+      "amount": 19000,
+      "invoice_id": "INV-1221"
+    },
+    {
+      "source": "C022",
+      "target": "C028",
+      "amount": 20000,
+      "invoice_id": "INV-1222"
+    },
+    {
+      "source": "C022",
+      "target": "C028",
+      "amount": 13000,
+      "invoice_id": "INV-1223"
+    },
+    {
+      "source": "C022",
+      "target": "C028",
+      "amount": 25000,
+      "invoice_id": "INV-1224"
+    },
+    {
+      "source": "C022",
+      "target": "C028",
+      "amount": 21000,
+      "invoice_id": "INV-1225"
+    },
+    {
+      "source": "C022",
+      "target": "C028",
+      "amount": 25000,
+      "invoice_id": "INV-1226"
+    },
+    {
+      "source": "C022",
+      "target": "C028",
+      "amount": 13000,
+      "invoice_id": "INV-1227"
+    },
+    {
+      "source": "C022",
+      "target": "C028",
+      "amount": 7000,
+      "invoice_id": "INV-1228"
+    },
+    {
+      "source": "C023",
+      "target": "C029",
+      "amount": 22000,
+      "invoice_id": "INV-1229"
+    },
+    {
+      "source": "C023",
+      "target": "C029",
+      "amount": 9000,
+      "invoice_id": "INV-1230"
+    },
+    {
+      "source": "C023",
+      "target": "C029",
+      "amount": 12000,
+      "invoice_id": "INV-1231"
+    },
+    {
+      "source": "C023",
+      "target": "C029",
+      "amount": 9000,
+      "invoice_id": "INV-1232"
+    },
+    {
+      "source": "C023",
+      "target": "C029",
+      "amount": 7000,
+      "invoice_id": "INV-1233"
+    },
+    {
+      "source": "C023",
+      "target": "C029",
+      "amount": 18000,
+      "invoice_id": "INV-1234"
+    },
+    {
+      "source": "C022",
+      "target": "C029",
+      "amount": 19000,
+      "invoice_id": "INV-1235"
+    },
+    {
+      "source": "C022",
+      "target": "C029",
+      "amount": 6000,
+      "invoice_id": "INV-1236"
+    },
+    {
+      "source": "C022",
+      "target": "C029",
+      "amount": 18000,
+      "invoice_id": "INV-1237"
+    },
+    {
+      "source": "C022",
+      "target": "C029",
+      "amount": 23000,
+      "invoice_id": "INV-1238"
+    },
+    {
+      "source": "C022",
+      "target": "C029",
+      "amount": 23000,
+      "invoice_id": "INV-1239"
+    },
+    {
+      "source": "C022",
+      "target": "C029",
+      "amount": 20000,
+      "invoice_id": "INV-1240"
+    },
+    {
+      "source": "C022",
+      "target": "C029",
+      "amount": 16000,
+      "invoice_id": "INV-1241"
+    },
+    {
+      "source": "C022",
+      "target": "C029",
+      "amount": 17000,
+      "invoice_id": "INV-1242"
+    },
+    {
+      "source": "C024",
+      "target": "C030",
+      "amount": 18000,
+      "invoice_id": "INV-1243"
+    },
+    {
+      "source": "C024",
+      "target": "C030",
+      "amount": 5000,
+      "invoice_id": "INV-1244"
+    },
+    {
+      "source": "C024",
+      "target": "C030",
+      "amount": 15000,
+      "invoice_id": "INV-1245"
+    },
+    {
+      "source": "C024",
+      "target": "C030",
+      "amount": 17000,
+      "invoice_id": "INV-1246"
+    },
+    {
+      "source": "C024",
+      "target": "C030",
+      "amount": 19000,
+      "invoice_id": "INV-1247"
+    },
+    {
+      "source": "C024",
+      "target": "C030",
+      "amount": 24000,
+      "invoice_id": "INV-1248"
+    },
+    {
+      "source": "C021",
+      "target": "C030",
+      "amount": 17000,
+      "invoice_id": "INV-1249"
+    },
+    {
+      "source": "C021",
+      "target": "C030",
+      "amount": 23000,
+      "invoice_id": "INV-1250"
+    },
+    {
+      "source": "C021",
+      "target": "C030",
+      "amount": 5000,
+      "invoice_id": "INV-1251"
+    },
+    {
+      "source": "C021",
+      "target": "C030",
+      "amount": 25000,
+      "invoice_id": "INV-1252"
+    },
+    {
+      "source": "C007",
+      "target": "C024",
+      "amount": 53000,
+      "invoice_id": "INV-1253"
+    },
+    {
+      "source": "C009",
+      "target": "C024",
+      "amount": 71000,
+      "invoice_id": "INV-1254"
+    },
+    {
+      "source": "C012",
+      "target": "C023",
+      "amount": 73000,
+      "invoice_id": "INV-1255"
+    },
+    {
+      "source": "C009",
+      "target": "C024",
+      "amount": 62000,
+      "invoice_id": "INV-1256"
+    },
+    {
+      "source": "C012",
+      "target": "C021",
+      "amount": 99000,
+      "invoice_id": "INV-1257"
+    },
+    {
+      "source": "C010",
+      "target": "C022",
+      "amount": 38000,
+      "invoice_id": "INV-1258"
+    },
+    {
+      "source": "C005",
+      "target": "C021",
+      "amount": 61000,
+      "invoice_id": "INV-1259"
+    },
+    {
+      "source": "C005",
+      "target": "C022",
+      "amount": 60000,
+      "invoice_id": "INV-1260"
+    },
+    {
+      "source": "C012",
+      "target": "C021",
+      "amount": 57000,
+      "invoice_id": "INV-1261"
+    },
+    {
+      "source": "C009",
+      "target": "C023",
+      "amount": 51000,
+      "invoice_id": "INV-1262"
+    },
+    {
+      "source": "C006",
+      "target": "C022",
+      "amount": 69000,
+      "invoice_id": "INV-1263"
+    },
+    {
+      "source": "C005",
+      "target": "C023",
+      "amount": 78000,
+      "invoice_id": "INV-1264"
+    },
+    {
+      "source": "C008",
+      "target": "C021",
+      "amount": 61000,
+      "invoice_id": "INV-1265"
+    },
+    {
+      "source": "C009",
+      "target": "C021",
+      "amount": 35000,
+      "invoice_id": "INV-1266"
+    },
+    {
+      "source": "C011",
+      "target": "C023",
+      "amount": 38000,
+      "invoice_id": "INV-1267"
+    },
+    {
+      "source": "C005",
+      "target": "C003",
+      "amount": 36000,
+      "invoice_id": "INV-1268"
+    },
+    {
+      "source": "C011",
+      "target": "C001",
+      "amount": 33000,
+      "invoice_id": "INV-1269"
+    },
+    {
+      "source": "C007",
+      "target": "C004",
+      "amount": 37000,
+      "invoice_id": "INV-1270"
+    },
+    {
+      "source": "C012",
+      "target": "C003",
+      "amount": 39000,
+      "invoice_id": "INV-1271"
+    },
+    {
+      "source": "C010",
+      "target": "C003",
+      "amount": 25000,
+      "invoice_id": "INV-1272"
+    },
+    {
+      "source": "C012",
+      "target": "C003",
+      "amount": 25000,
+      "invoice_id": "INV-1273"
+    },
+    {
+      "source": "C010",
+      "target": "C004",
+      "amount": 11000,
+      "invoice_id": "INV-1274"
+    },
+    {
+      "source": "C007",
+      "target": "C003",
+      "amount": 41000,
+      "invoice_id": "INV-1275"
+    },
+    {
+      "source": "C017",
+      "target": "C010",
+      "amount": 15000,
+      "invoice_id": "INV-1276"
+    },
+    {
+      "source": "C013",
+      "target": "C009",
+      "amount": 21000,
+      "invoice_id": "INV-1277"
+    },
+    {
+      "source": "C016",
+      "target": "C006",
+      "amount": 28000,
+      "invoice_id": "INV-1278"
+    },
+    {
+      "source": "C016",
+      "target": "C012",
+      "amount": 27000,
+      "invoice_id": "INV-1279"
+    },
+    {
+      "source": "C020",
+      "target": "C012",
+      "amount": 30000,
+      "invoice_id": "INV-1280"
+    },
+    {
+      "source": "C017",
+      "target": "C006",
+      "amount": 12000,
+      "invoice_id": "INV-1281"
+    },
+    {
+      "source": "C017",
+      "target": "C008",
+      "amount": 26000,
+      "invoice_id": "INV-1282"
+    },
+    {
+      "source": "C020",
+      "target": "C010",
+      "amount": 22000,
+      "invoice_id": "INV-1283"
+    },
+    {
+      "source": "C019",
+      "target": "C010",
+      "amount": 28000,
+      "invoice_id": "INV-1284"
+    },
+    {
+      "source": "C018",
+      "target": "C010",
+      "amount": 27000,
+      "invoice_id": "INV-1285"
+    },
+    {
+      "source": "C023",
+      "target": "C003",
+      "amount": 36000,
+      "invoice_id": "INV-1286"
+    },
+    {
+      "source": "C021",
+      "target": "C002",
+      "amount": 40000,
+      "invoice_id": "INV-1287"
+    },
+    {
+      "source": "C022",
+      "target": "C002",
+      "amount": 33000,
+      "invoice_id": "INV-1288"
+    },
+    {
+      "source": "C023",
+      "target": "C003",
+      "amount": 26000,
+      "invoice_id": "INV-1289"
+    },
+    {
+      "source": "C023",
+      "target": "C002",
+      "amount": 43000,
+      "invoice_id": "INV-1290"
+    },
+    {
+      "source": "C023",
+      "target": "C001",
+      "amount": 65000,
+      "invoice_id": "INV-1291"
+    }
+  ]
+}
